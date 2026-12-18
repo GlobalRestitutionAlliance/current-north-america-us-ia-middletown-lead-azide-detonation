@@ -418,3 +418,34 @@ YouTube `dA-MerLI9vk` en-orig auto-caption VTT (611,835 B; captured via yt-dlp a
 
 ### Tooling notes (reusable)
 yt-dlp installed via `python -m pip` (2026.12.12); subtitle-only capture works for YouTube when video formats are SABR/impersonation-limited; USAspending award API (`api.usaspending.gov/api/v2/awards/<generated_unique_award_id>`) returns clean JSON without a key.
+
+## F-28. Round-18 corpus: worker-exposure testimony, the discrepancy's official source, DoW NEPA procedures, and the UI health library (17 captures)
+
+**Corpus:** US-IAA-0186..0202. Three long-standing leads resolved, one discrepancy fully sourced, and the V-35 worker-health library captured.
+
+### The DU-scatter discrepancy is now sourced on BOTH sides (V-33)
+- **Official side (0186, GlobalSecurity FS-12 page citing TNA/COE reports):** 701 hydroshots 1965-73 dispersed ~4,000 kg (8,820 lb) DU "**scattered as far as several hundred feet from the FS-12 firing point**"; device = 1-3 kg hemispherical shaped charge + ~22 kg (48.5 lb) DU ring; detonation "pulverized the containing ring... coarse fragments to very fine particles"; post-test fragment collection SOP; AEC air monitoring (5.3E-13 Ci/ml at FS-12) "did not detect any DU-radioactivity at the IAAAP boundaries" (DU settles rapidly); **1975 AEC limited cleanup** (inches of soil + "a couple hundred square meters" periphery -> Illinois disposal); site to Army 1975; **2000: fragments rediscovered -> FS-12 discontinued**; 1975-2000 "limited potential for incidental, inhalation exposure."
+- **Anecdotal side (Barn Raising, recorded round 12):** worker account "shrapnel would blow at least a mile in each direction, into populated areas."
+- **New official testimony (0191, DOE BAECP Needs Assessment 2003):** "8,800 pounds of depleted uranium was exploded at FS12 in 701 hydroshots"; workers "picking up hot shards of depleted uranium" — "We picked it up **bare-handed for at least a year**... pieces... might weigh **8 or 10 pounds**... over 120 decibels, but we had **no hearing protection** since they called it '**impact noise**'"; "**DU caught fire, often shot beyond fire barrier/perimeter into woods or fields; some not cleaned up outside fire barrier**"; "**Cancer cohort?**"; workers report "numerous types of cancer including bladder cancer." The DOE document's "beyond fire barrier/perimeter into woods or fields" partially ALIGNS with the mile-scale anecdote directionally (material left outside the barrier) even though the official scatter figure remains "several hundred feet" — both recorded faithfully; discrepancy stands as documented.
+
+### DoW NEPA procedures captured (V-18 item #2 closed)
+- **0189:** DoW NEPA Implementing Procedures **v1.3, last updated September 3, 2026** — the exact document the Army EA/FONSI cite; change log shows the DoD->DoW rename April 30, 2026; CATEX appendices A/B/C.
+- **0190:** CATEX Guidance memo (signed **Dale R. Marks**, Sept 3, 2026; POC Terry Bowers): streamlining for "rapid deployment of military projects vital to national security."
+- **0188 (DENIX hub):** "All existing DoW Component NEPA regulations that were published in the CFR have been **rescinded and replaced** with enterprise-wide DoW NEPA procedures."
+- Remaining V-18 open item: EPA's own NEPA posture for the permit action; whether any CATEX was considered (EA/FONSI was used instead).
+
+### The Jan-6-2000 town hall is now primary-recorded (V-33)
+- **0193 (Radio Iowa, Jan 6, 2000):** Harkin announces the afternoon town hall; "nukes were made at the Iowa Army Ammunition Plant north of Burlington between 1947 and '75"; workers "suffering from cancer and other severe health problems which may be due to their exposure to nuclear materials"; **Secretary of Energy Bill Richardson attending**; DoD "neither confirm nor deny" vs DOE "it's true"; Pentagon must "**come clean**"; 4 p.m., Burlington City Hall. Triangulation complete: Radio Iowa + OSTI ("Secretary's Commitment made on January 6, 2000") + Harkin Oct-19-1999 release + govinfo testimony.
+
+### Remediation status + the FY2026 coincidence (V-34)
+- **0192 (USACE, Mar 31, 2023, Mike Kessler):** FS-12 remediation "completed" despite "significant... mechanical delays"; ~**44,270 CY** DU-contaminated soil shipped (43,386 through FY22 + 884.22); **PRAR/FSSE** for FS-12 units cleared in 2021 with regulators; OU-8 closeout documentation; **"Turnover to [DOE's] Office of Legacy Management after Remediation Complete is scheduled for fiscal year 2026"** — the FUSRAP turnover year IS the detonation year. PRAR/FSSE + turnover docs = FOIA/AR leads.
+- **0202 (Installation Action Plan, March 2001, 80 pp):** the post-disclosure IRP/SWMU restoration program — administrative bridge from the secrecy era to the remediation era.
+
+### The UI worker-health library is captured (V-35)
+- **0194 (Mikulski PhD dissertation, UI 2011):** BeS + pneumoconiosis; DoE cohort N=6,797 (52% confirmed deceased via SSDI by 7/08); Study 3: ILO parenchymal prevalence "higher than in other DoE studies"; IAAAP: built 1941-43; GOCO 19,000+ acres/1,000 buildings/142 mi roads/103 mi rail; Line 1 1949-mid-1975; production to Pantex Jul-1975; ~40,000 workforce 1948-2004, up to 7,000 DoE.
+- **0195-0201 (seven UI/FWP publications):** Apr-2008 screenings — new cancers: lung 7 (1.0%), **mesothelioma 2 (0.3%)**, prostate 4, CLL 1, thyroid 1, colon 1; BeLPT abnormal 38 (3.5%). 2010 ILO-exposure — 757 workers: 60 (7.9%) parenchymal, 35 (4.6%) isolated pleural. Nov-2009 BeS — 23 (2.3%) sensitized; dose-response (3.9% directly exposed). 2011 spirometry-ILO — 45 (5.9%) parenchymal, 37 (4.9%) pleural, 19 (2.5%) coincident. 2011 emotional distress + Apr-2008 Line-1 distress (psychosocial record). 2010 legacy presentation — "worker protection was inadequate and inappropriate by today's standards."
+- **NOT resolved:** the "SMR mesothelioma 6.20 / asbestosis 9.28 / lung 1.38-2.47" mortality figures are NOT in the Mikulski dissertation — a separate UI mortality study remains unlocated (open lead). **NIOSH Technical Basis Document DCAS-TKBS-0001** (the HHS/NIOSH "not feasible to estimate with sufficient accuracy... radiation exposures for Line 1... March 1949 through December 1974" determination underlying the SEC designation) = cdc.gov 403 lead (browser retry pending). ATSDR Jan-5-2004 public health consultation (Be + DU) = lead.
+- **Actors +2:** A-70 Mikulski, A-71 Kessler.
+
+### Tooling note (round 18)
+Browser page-context fetch -> localhost bridge **stopped working mid-session** (Brave local-network gating: TCP connects, zero HTTP bytes delivered; PNA headers didn't help). Workaround in force: **top-level navigation + textContent** for HTML targets (used for 0192/0193). Akamai-hosted PDFs (USACE Portals: FY24 info paper, FS-2011 report; cdc.gov NIOSH TBD) remain leads until the browser route recovers or mirrors surface.

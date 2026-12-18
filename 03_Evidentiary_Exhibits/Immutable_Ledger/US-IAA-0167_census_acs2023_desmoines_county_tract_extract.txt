@@ -1,0 +1,20 @@
+=== CAPTURE METADATA ===
+Source: U.S. Census Bureau Data API (ACS 5-Year Estimates, 2023)
+Query: https://api.census.gov/data/2023/acs/acs5?get=NAME,B01003_001E,B19013_001E,B17020_002E,B03001_003E,B02001_002E,B02001_003E,B02001_004E,B02001_005E,B02001_006E,B02001_007E,B02001_008E,B02001_009E,B25003_002E,B25003_003E&for=tract:*&in=state:19  [API key withheld from artifact]
+Note: state-wide wildcard query; specific-geography (for=county:X / for=tract:XXXXXX) queries returned errors on this key tier, so Iowa-wide tract data was fetched and filtered locally to Des Moines County.
+Captured: 2026-12-18T17:37:50Z (UTC)
+Variables: B01003_001E=total pop; B19013_001E=median household income; B17020_002E=population below poverty level; B03001_003E=Hispanic or Latino; B02001_002E..009E=race/ethnicity categories; B25003_002E=owner-occupied; B25003_003E=renter-occupied
+Relevance: V-17/V-22 — EPA internal memo (US-IAA-0029/0008) omitted Census Tract 7 from the permit's directional deposition-avoidance list; memo rationale = density 438.9/sq mi, undeveloped land, Southeast Iowa Regional Airport. Tract 000700 = the carve-out; Tract 000800 = the 'most-developed' protected neighbor directly west of it.
+=== DATA (Des Moines County, Iowa — all tracts; CSV) ===
+NAME,B01003_001E,B19013_001E,B17020_002E,B03001_003E,B02001_002E,B02001_003E,B02001_004E,B02001_005E,B02001_006E,B02001_007E,B02001_008E,B02001_009E,B25003_002E,B25003_003E,state,county,tract
+Census Tract 2; Des Moines County; Iowa,2478,55490,388,24,2336,0,0,10,1,27,104,47,802,424,19,057,000200
+Census Tract 3; Des Moines County; Iowa,3701,33238,1126,70,2365,389,0,272,0,28,647,68,710,1064,19,057,000300
+Census Tract 4; Des Moines County; Iowa,3558,39905,907,315,3002,253,71,0,0,80,152,0,995,596,19,057,000400
+Census Tract 5; Des Moines County; Iowa,4476,56960,486,50,3509,599,0,0,0,0,368,77,1881,286,19,057,000500
+Census Tract 6; Des Moines County; Iowa,3726,59717,309,421,3214,18,35,0,0,0,459,347,1210,596,19,057,000600
+Census Tract 7; Des Moines County; Iowa,3140,75750,361,45,2858,90,0,58,0,41,93,54,1112,379,19,057,000700
+Census Tract 8; Des Moines County; Iowa,3446,53810,645,130,2978,198,0,0,0,17,253,157,942,464,19,057,000800
+Census Tract 9; Des Moines County; Iowa,3452,77936,251,32,3200,13,0,0,0,32,207,0,1244,272,19,057,000900
+Census Tract 10; Des Moines County; Iowa,4672,77438,360,160,4304,39,0,61,0,0,268,33,1540,313,19,057,001000
+Census Tract 11; Des Moines County; Iowa,3393,73571,352,77,3174,0,0,5,0,29,185,50,1156,200,19,057,001100
+Census Tract 12; Des Moines County; Iowa,2555,87639,169,27,2372,29,1,33,0,4,116,10,903,99,19,057,001200

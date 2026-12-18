@@ -1,0 +1,34 @@
+SOURCE: https://apnews.com/article/iowa-army-ammunition-lead-detonation-2d2d7bfaf8ceacddcbea10ed97b097ce
+TITLE: "US Army delays detonation of bomb-making chemicals in Iowa after public safety concerns raised | AP News"
+BYLINE: Hannah Fingerhut, Jessica Hill and Susan Montoya Bryan (AP); published 2026-11-19
+CAPTURE METHOD: Browser-rendered text capture via OpenCode browse extension (user's Brave browser); direct urllib 403-blocked. Captured 2026-12-18 ~17:05 UTC. Nav/related-stories trimmed; body verbatim to capture-slice boundary (tail cut at "The detonatio…" — recapture optional).
+VERIFICATION: PUBLIC_CAPTURE_UNAUTHENTICATED / PENDING_LEGAL_REVIEW.
+
+--- ARTICLE BODY (verbatim, to slice boundary) ---
+DES MOINES, Iowa (AP) — The U.S. Army decided to delay Friday's detonation of several tons of bomb-making chemicals in southeast Iowa after an outpouring of public concern that a cloud of lead dust could cause environmental contamination and health problems.
+
+The plan is now to carry it out on Monday.
+
+Iowa Gov. Kim Reynolds, who was among those who called for the detonation to be delayed as the clock ticked down Thursday, spoke directly with Acting Secretary of the Army Adam Telle, her office said. Environmental groups filed a lawsuit earlier in the day, seeking emergency court action to halt the plan.
+
+Planning for the detonation at the Iowa Army Ammunition Plant began after staff earlier this year found several dozen barrels containing lead azide that had degraded, "creating a highly unstable and dangerous situation," according to an emergency permit approved last week by the U.S. Environmental Protection Agency. Moving or relocating it posed an unacceptable risk of accidental detonation, a possibility that increases in cold weather.
+
+"This will delay the detonation until the latest possible moment prior to a forecasted temperature drop, which would risk further destabilization of the material," Telle said in a post on X announcing the push to Monday.
+
+The Army had shared details during a public meeting in Middletown in October, but a public advisory Sunday was the first time other communities — some as far away as 100 miles (160 kilometers) — became aware of the potential impact. Nearly 400 people live in Middletown — about 160 miles (257 kilometers) southeast of Des Moines — but thousands more in surrounding areas could be affected by detonated material that could disperse in the air and land on the ground.
+
+"Public communication is essential to public trust," Telle said.
+
+Vibrations from the two planned blasts were expected to be quick, but they could break old windows in the Middletown area. That led officials to recommend some residents in Middletown vacate the area.
+
+Iowans in the region were told to stay inside; keep windows and doors closed; bring pets and livestock indoors; and clean cars, windowsills and outdoor surfaces afterward.
+
+"The detonatio… [capture slice ends here; article tail not captured]
+
+--- ANALYTICAL NOTES (KEY NOTIFICATION-RECORD FACTS) ---
+1. **October public meeting = Middletown-only.** "A public advisory Sunday [Nov 15] was the FIRST time other communities — some as far away as 100 miles — became aware of the potential impact." Direct support for the critics' "cast a wider net" argument (V-15/V-32) and against the Army's "immediately began communicating" claim's breadth (the March-onward communication was Middletown/modeled-impact-area-centric per the Army's own article text).
+2. **Gov. Reynolds called for the delay and spoke directly with Telle** (her office) — the sitting governor was an active decision-input on Nov 19, alongside Sand's non-agreement (US-IAA-0101..0103).
+3. Middletown population ~400; "thousands more in surrounding areas could be affected."
+4. Window-damage risk → vacate recommendation for Middletown area; regional stay-inside/livestock/cleaning guidance.
+5. Telle X post quoted (cross-ref US-IAA-0117 army.mil article + US-IAA-0129 mirror + US-IAA-0130 timestamped record).
+6. "Several dozen barrels" (AP) vs "68 drums/barrels" (permit/court) — AP's vaguer framing noted.

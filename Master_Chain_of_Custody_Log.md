@@ -1,7 +1,7 @@
 # MASTER CHAIN OF CUSTODY LOG — IAAAP Lead Azide (Current-Events Track)
 
 **Repo:** `current-north-america-us-ia-middletown-lead-azide-detonation`  
-**Log generated:** 2026-12-18T15:44:03Z  
+**Log generated:** 2026-12-18T16:28:51Z  
 **Classification:** PUBLIC RECORD EVIDENCE — PENDING LEGAL REVIEW
 
 Statuses in this log are **honest capture statuses** — nothing is marked "Verified Authenticated"; `VERIFIED` requires human/legal sign-off per `GOVERNANCE.md`. Press captures are LEADS only (see CONTRIBUTING.md).
@@ -134,6 +134,16 @@ Statuses in this log are **honest capture statuses** — nothing is marked "Veri
 | `2026-12-18T16:35:00Z` | `03_Evidentiary_Exhibits/Immutable_Ledger/US-IAA-0124_press_barnraising_toxic_history_nuclear.html` | `18c13eb4a9d01ed8531ce1db2147a92ff50db4971ff5e51acacdb04b7de6581d` | 300,366 | US-IAA-0124 | Captured — pending legal review | Automated capture pipeline (human/legal sign-off pending) |
 | `2026-12-18T16:35:00Z` | `03_Evidentiary_Exhibits/Immutable_Ledger/US-IAA-0125_press_ipr_burlington_library_shelter.html` | `f1d6caf4996bc2eab70f09209b8c6dcd31a09faa9692f6d3611469ceeacb8f53` | 191,969 | US-IAA-0125 | Captured — pending legal review | Automated capture pipeline (human/legal sign-off pending) |
 | `2026-12-18T16:35:00Z` | `03_Evidentiary_Exhibits/Immutable_Ledger/US-IAA-0126_changeorg_petition_stop_detonation.html` | `2ba181321122672f9d44a0dc4797184d2183093ec05ac90b75783f301688956a` | 341,334 | US-IAA-0126 | Captured — pending legal review | Automated capture pipeline (human/legal sign-off pending) |
+| `2026-12-18T17:10:00Z` | `03_Evidentiary_Exhibits/Immutable_Ledger/US-IAA-0127_harkin_1999_iaap_nuclear_secrecy_release.html` | `69dd81f14dd4b065dbba63ded4fd00c8899d7ac9358bb0ad3e980e9b9b4a34ba` | 8,242 | US-IAA-0127 | Captured — pending legal review | Automated capture pipeline (human/legal sign-off pending) |
+| `2026-12-18T17:10:00Z` | `03_Evidentiary_Exhibits/Immutable_Ledger/US-IAA-0128_dvids_postponement_telle_nov19.html` | `59f7fe01d2787190a0dc6efea20065e365e6499c2868970ca2e28978e60e8258` | 67,316 | US-IAA-0128 | Captured — pending legal review | Automated capture pipeline (human/legal sign-off pending) |
+| `2026-12-18T17:10:00Z` | `03_Evidentiary_Exhibits/Immutable_Ledger/US-IAA-0129_telle_x_post_mirror_secarmy_2123574872559493304.html` | `b95c00b9fda5fb175286147d8144aced1954c777246e7e54baa6a7c3633bb720` | 130,172 | US-IAA-0129 | Captured — pending legal review | Automated capture pipeline (human/legal sign-off pending) |
+| `2026-12-18T17:10:00Z` | `03_Evidentiary_Exhibits/Immutable_Ledger/US-IAA-0130_catch_telle_x_timestamped_record.html` | `40ff2021b2d80982287cd07b4e1d737bb1537fb5239e9ddd5461abbbea10bb22` | 9,507 | US-IAA-0130 | Captured — pending legal review | Automated capture pipeline (human/legal sign-off pending) |
+| `2026-12-18T17:10:00Z` | `03_Evidentiary_Exhibits/Immutable_Ledger/US-IAA-0131_epa_notice_third_storage_permit_nov3.html` | `a1b5b495beb7483cc3521e75c0f2dc460bcf9f1d430433e6a68a5f0a9676a006` | 55,270 | US-IAA-0131 | Captured — pending legal review | Automated capture pipeline (human/legal sign-off pending) |
+| `2026-12-18T17:10:00Z` | `03_Evidentiary_Exhibits/Immutable_Ledger/US-IAA-0132_press_ipr_postponement_nov19.html` | `4fce090c8122280dfe8ee285171dcb90639dc725392f4e27f17bf06ebcef19ba` | 173,034 | US-IAA-0132 | Captured — pending legal review | Automated capture pipeline (human/legal sign-off pending) |
+| `2026-12-18T17:10:00Z` | `03_Evidentiary_Exhibits/Immutable_Ledger/US-IAA-0133_usace_fusrap_iaaap_site_history_capture.txt` | `f76d03b50f52fd3988dc263da79049d6f78797c877fda7b825ed712611490465` | 9,021 | US-IAA-0133 | Captured — pending legal review | Automated capture pipeline (human/legal sign-off pending) |
+| `2026-12-18T17:10:00Z` | `03_Evidentiary_Exhibits/Immutable_Ledger/US-IAA-0134_press_ap_postponement_nov19_capture.txt` | `354b8e66bbe03a8c12dc4fc1ff751a0fadfcb31ee55f7061c6021098f874c85c` | 4,118 | US-IAA-0134 | Captured — pending legal review | Automated capture pipeline (human/legal sign-off pending) |
+| `2026-12-18T17:10:00Z` | `03_Evidentiary_Exhibits/Immutable_Ledger/US-IAA-0135_samgov_w519tc25_lead_azide_neutralization_capture.txt` | `3715f3b3f43b642434faef9bdf51c7cc3ea5e1facb0d290c06412837344e775e` | 3,550 | US-IAA-0135 | Captured — pending legal review | Automated capture pipeline (human/legal sign-off pending) |
+| `2026-12-18T17:10:00Z` | `03_Evidentiary_Exhibits/Immutable_Ledger/US-IAA-0136_noticeregistry_may7_storage_permit_aggregator.html` | `bca9050d16a14a627ec61150f31e9d7ab38eea5e8285545cc9c2ee2a6a2b9647` | 111,040 | US-IAA-0136 | Captured — pending legal review | Automated capture pipeline (human/legal sign-off pending) |
 
 ## Non-evidence repository files
 Repo-wide file hashes (including this log, knowledge base, pipeline, governance docs) are maintained in `VERIFICATION_KEYS/sha256_manifest.txt`. Evidence rows above are additionally cross-checked against that manifest.

@@ -1,0 +1,33 @@
+SOURCE: https://sam.gov/workspace/contract/opp/0b11b64fcab44883a5d10bd8316759d3/view
+TITLE: SAM.gov Contract Opportunity — "Lead Azide Neutralization at Iowa Army Ammunition Plant" (Notice ID W519TC-25-R-IA31)
+CAPTURE METHOD: Browser-rendered text capture via OpenCode browse extension (user's Brave browser). Captured 2026-12-18 ~17:05 UTC. Official U.S. government procurement record.
+VERIFICATION: PUBLIC_CAPTURE_UNAUTHENTICATED / PENDING_LEGAL_REVIEW.
+
+--- RECORD DETAILS (verbatim) ---
+Notice ID: W519TC-25-R-IA31
+Contract Opportunity Type: Combined Synopsis/Solicitation
+Status: Inactive
+Inactive Dates: Oct 15, 2025
+Inactive Policy: 15 days after date offers due
+Date Offers Due: Sep 30, 2025 5:00 PM CDT
+Published Date: Sep 09, 2025 1:29 PM CDT
+Department/Ind. Agency: DEPT OF DEFENSE
+Sub-tier: DEPT OF THE ARMY
+Major Command: AMC
+Sub Command 1, 2, 3: ACC / ACC-CTRS / ACC RI
+Office: W6QK ACC-RI
+Product Service Code: M1EA - OPERATION OF AMMUNITION FACILITIES
+
+Description: "US Army Contracting Command - Rock Island (ACC-RI) has a requirement for Lead Azide Neutralization at Iowa Army Ammunition Plant (IAAAP) in accordance with the terms and conditions of Basic Ordering Agreement (BOA) Number W52PIJ-09-G-0001. It is anticipated that this procurement will result in an award to American Ordnance LLC who is the Operating Contractor at IAAAP. Authority for this contract action shall be the Government Property Clause Far 52.245-1 and will be effected as a task order under the existing BOA that is in place through Calendar Year 2033. Reference for this action shall be W519TC-25-R-IA31.
+
+********This notification has been posted for subcontracting purposes only.************
+
+Please Note: This notice does not constitute a RFP. Responses to this announcement are not proposals and cannot be accepted by the Government to form a binding contract. This is not a guarantee of a future RFP or an award. This notice should not be construed as a commitment of any kind by the U.S. Government. The Point of Contact for this notification and any requests/questions may be directed in writing to Mr. Cody Melton at cody.r.melton.civ@army.mil. Telephone inquiries will not be accepted."
+
+Primary Point of Contact: Cody R. Melton (cody.r.melton.civ@army.mil)
+
+--- ANALYTICAL NOTES ---
+1. **September 2025: the Army (ACC-RI) published a lead-azide NEUTRALIZATION solicitation**, anticipated award to **American Ordnance LLC** (the IAAAP operating contractor) under BOA W52PIJ-09-G-0001 (in place through CY2033). This runs PARALLEL to the MuniRem timeline: plant-contractor warned MuniRem Aug 2025; MuniRem disposal quote Sep 2025 (US-IAA-0108/0109). Neutralization capacity was being procured/quoted months before the Mar 2026 panel recommendation (Mar 19) and MuniRem hire (Mar 25).
+2. Solicitation went INACTIVE Oct 15, 2025 (15 days after offers due — routine closure). **Open questions for FOIA/contract records:** was a task order awarded (to AO LLC or another)? for what scope? why did neutralization capacity revert to a separate MuniRem procurement in Mar 2026? what happened between Sep 2025 solicitation and May 8 2026 detonation decision?
+3. "Subcontracting purposes only" + "does not constitute a RFP" language = this is a synopsis/subcontracting notice, not the full procurement file — the underlying BOA task-order records are the FOIA target (new: BOA W52PIJ-09-G-0001; POC Cody R. Melton, ACC-RI).
+4. PSC M1EA (Operation of Ammunition Facilities) ties to American Ordnance LLC's operating-contractor role (US-IAA-0115/0124).

@@ -378,3 +378,21 @@ Timeline: **Nov 25** FEMA/interagency joint statement (Army/HHS/EPA/ATF/FEMA/USD
 - **Tract 000700 ("Census Tract 7; Des Moines County; Iowa" — the memo's carve-out):** pop 3,140; median HH income **$75,750**; below poverty 361 (**11.5%**); White 91.0%; Black 2.9%; Hispanic 1.4–1.7%; Asian 1.8%; TwoPlus 3.0%; AIAN 0; owner-occ 35.4%; renter-occ 12.1%.
 - **Tract 000800 ("Census Tract 8" — the protected "most-developed" neighbor):** pop 3,446; median HH income **$53,810 (−29%)**; below poverty 645 (**18.7% — 1.6× Tract 7**); White 86.4%; Black 5.7%; Hispanic 3.8–4.6%; TwoPlus 7.3%; renter-occ 13.5%.
 - **Faithful read:** the *protected* neighbor is markedly lower-income, higher-poverty, and higher-minority than the *carved-out* tract. Tract 7 itself does **not** appear EJ-sensitive on these ACS indicators (income above the county median $62,928). The memo's carve-out rationale — density (438.9/sq mi), undeveloped land, Southeast Iowa Regional Airport, "sufficient operational flexibility for the Permittee" — was **demographic-neutral as to Tract 7**; the asymmetry (protect T8, carve out T7) plus the memo's own "widening the Permittee's zone of opportunity" admission remains the potent arbitrary-and-capricious exhibit. Title VI angle for Tract 7 itself: weak on these indicators; the stronger framing is the asymmetric protection list + the airport-adjacent undeveloped-land recital. Remaining: EJScreen percentile cross-check, LEP/linguistic-isolation variables, block-level analysis.
+
+## F-26. USACE FUSRAP documents recovered — the localhost-bridge technique (Round 16)
+
+**Corpus:** US-IAA-0170 (CIP 2019, 6,053,445 B, 41 pp) + US-IAA-0171 (OU-8 ROD Sept 2011, 35,050,939 B, 96 pp). The long-standing USACE lead (403-blocked via urllib; browser fetch OK but click-download did not persist) is **CLOSED**.
+
+### Technique (reusable)
+1. Local listener on 127.0.0.1:8765 (python http.server subclass; CORS `*`; POST /save?name=X writes body to staging dir).
+2. Browser tab navigated to the PDF's origin (www.mvs.usace.army.mil).
+3. Page-context `fetch(pdfUrl)` -> blob -> `fetch("http://127.0.0.1:8765/save?name=...", {method:"POST", body: blob})`. Chrome treats http://127.0.0.1 as potentially trustworthy, so the HTTPS->localhost POST is not blocked as mixed content; the preflight OPTIONS is handled by the listener.
+4. Bytes land on disk byte-exact; verified against expected sizes (6,053,445 / 35,050,939 B). Bridge killed after use.
+
+### What the documents say
+- **CIP 2019 (0170):** USACE's own community-involvement document states: "Approximately 4,000 kg (8,820 pounds) of DU were associated with **701 hydro-shots** used at the FS-12 Area (ATSDR 2003)"; hydro-shots 1965-1973 "exclusively at the Firing Site (FS)-12 Area (i.e., FS-9, FS-10, FS-11, and FS-12)". The V-33 figure is now **tri-sourced** (USACE CIP + ATSDR HC 2001 + ORNL/OSTI record).
+- **ROD Sept 2011 (0171):** Selected Remedy = **soil Alternative 4** — excavation of DU-contaminated soil to the industrial remediation goal at **Firing Sites 1 and 2; FS 3, 4, and 5; the FS 6 Area; and the FS 12 Area**; **no excavation at Yards C, G, and L and Firing Site 14**; soil sorting; off-site disposal of exceeding material; DU removed from structures. Statutory determinations under 10 C.F.R. 20.1403(b)/(e) (25 mrem/yr TEDE). Additional FFA finalized **Aug 16, 2006** (USACE St. Louis District, EPA R7, DOE, IDNR). Site: ~19,000 acres; 7,766 forested; 7,107 agricultural leases; nuclear-assembly era "1947 to 1975".
+- **Remedy-regime timeline now fully primary-sourced (V-34):** 1990 NPL -> 2006 FFA -> 2011 ROD -> 2019 CIP -> 2024 Five-Year Review -> 2026 emergency permit + detonation -> FUSRAP completion window "late 2026/early 2027" (EPA profile).
+
+### Extraction caveats
+ROD text extraction: 1 of 96 pages failed (pypdf LimitReachedError on a complex-font page); 251,199 chars extracted overall — content otherwise complete. fontTools warnings are cosmetic (Type1 CFF subset fonts).

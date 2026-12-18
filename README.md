@@ -12,7 +12,7 @@ Full sourced detail: `00_Master_Knowledge_Base/executive_summary_dossier.md` and
 
 ## Status
 
-**PENDING_LEGAL_REVIEW.** 55 primary-source artifacts captured, SHA-256 hashed, and indexed (`03_Evidentiary_Exhibits/CITATION_INDEX.csv`, US-IAA-0001..0055) — including the **raw monitoring datasets** behind epa.gov/IowaData (Xact air monitoring, air cassettes, soil, water, station registry; US-IAA-0050..0055). **Nothing here is `VERIFIED`** — that requires human/legal sign-off per project guardrails. User-reported items remain labeled *user-reported/unverified* in `pipeline/`.
+**PENDING_LEGAL_REVIEW.** 78 artifacts captured, SHA-256 hashed, and indexed (`03_Evidentiary_Exhibits/CITATION_INDEX.csv`, US-IAA-0001..0078): full court record, agency permits/releases, **raw monitoring datasets** (epa.gov/IowaData via ArcGIS REST), **independent third-party data** (NOAA HYSPLIT plume model; community GIS ag/waterway-impact analysis; StoryMaps), and **press/oversight captures (leads only)**. Forensic analysis: `00_Master_Knowledge_Base/data_analysis_findings.md`. **Nothing here is `VERIFIED`** — that requires human/legal sign-off per project guardrails. User-reported items remain labeled *user-reported/unverified* in `pipeline/`.
 
 ## Structure (Cuba-parallel, adapted for current events)
 
@@ -61,3 +61,7 @@ Adaptation notes vs. historical foundation: `04_International_Tribunals/` and `0
 - Army original Nov-15 advisory PDF: **BLOCKED** (api.army.mil bot protection; content quoted in opinion).
 - ~~Raw monitoring datasets (epa.gov/IowaData)~~ — **RESOLVED 2026-12-18:** raw layers captured via ArcGIS FeatureServer REST (US-IAA-0050..0055: Xact 415 records, air cassettes 39 locations, soil 61, water 77, stations 43 + viewer config). Water layer notes "remaining data pending" — re-query later.
 - Justia opinion PDF: Cloudflare-blocked; captured via CourtListener (US-IAA-0001 text + US-IAA-0010 RECAP PDF).
+- Truth Social pause-order post (ID 117667060434959655): BLOCKED (JS shell; browser navigation timeout) — press corroboration captured instead (US-IAA-0065..0068/0074/0077).
+- Politico + AP News articles: BLOCKED (403; alternate-UA retries failed) — AP content mirrored via PBS captures.
+- Bluesky/Reddit/X community testimony: BLOCKED (API 403/blocked; browser 15s navigation wall) — pipeline row tracks retry.
+- EPA public analytical-results services (soil/water): captured but **EMPTY** (US-IAA-0056/0057) — per-sample values not reproducible publicly; FOIA/AR path needed.

@@ -28,7 +28,7 @@ The lead azide (reactive D003 / toxic-for-lead D008; CAS 13424-46-9; DOT Hazard 
 4. **Agency scientific conclusions (non-detect)** are contested terrain: EPA releases [US-IAA-0003, 0011, 0012, 0038..0042] and independent UI results [US-IAA-0013, 0049] support "no deposition event"; petitioners' expert declarations (Thomas, Sahu, Fruin) [US-IAA-0025] and contemporaneous testing requests (hydrazoic acid, hydrogen cyanide, dinitrotoluenes, phthalates, diphenylamine — per secondary reporting, not captured) frame the evidentiary fight. **Raw datasets captured 2026-12-18** via the ArcGIS FeatureServer behind epa.gov/IowaData [US-IAA-0050..0055: Xact air monitoring 415 records; air cassette results 39 locations; non-structure soil 61 locations with Below_Background flags; water sampling 77 locations ("remaining data pending" per layer); station registry 43]. Water per-location results and remaining pending data are an open re-query action.
 5. **Redactions:** permit materials contain redacted elements for critical-infrastructure security at Army request [US-IAA-0008; US-IAA-0009 site profile] — FOIA/exemption analysis will matter for the AR.
 
-## 3. Evidence inventory (49 captures)
+## 3. Evidence inventory (78 captures)
 
 - **Court record (RECAP, docket 75150222 / PACER 116088):** US-IAA-0010, 0015..0037 (petition; emergency motion; stay orders; briefing schedule; exclusion notice; Teller/Macy/Shirley declarations; opposition; Exs. 1-4 incl. permit + EPA approval memo; supplement motion + expert declarations; date-change notice; opinion; clerk letter; modification notice + Dec 4 approval memo).
 - **Agency permits/notice:** US-IAA-0002 (public notice), 0008 (redacted permit PDF), 0028 (permit as filed).
@@ -37,14 +37,20 @@ The lead azide (reactive D003 / toxic-for-lead D008; CAS 13424-46-9; DOT Hazard 
 - **State:** US-IAA-0014 (Iowa HHS IAHAN-0021), 0045 (Gov. Reynolds), 0046 (Iowa HHS Nov 24 guidance), 0047 (Iowa DNR EPC packet Dec 15), 0048 (Missouri DNR).
 - **Independent/NGO:** US-IAA-0006 (stay motion PDF), 0007 (IEC statement), 0013 (UI IIHR), 0049 (UI IIHR results page).
 - **Court opinion text capture:** US-IAA-0001 (CourtListener browser-rendered; original Justia PDF Cloudflare-blocked).
+- **Raw monitoring data (2026-12-18):** US-IAA-0050..0055 (Xact 415 records; cassettes 39; soil locations 61; water locations 77; stations 43; viewer config). **Empty EPA results services:** US-IAA-0056/0057 (transparency finding F-3).
+- **Third-party data (2026-12-18):** US-IAA-0058 NOAA HYSPLIT independent plume model (380 kg assumed release + Army forecast comparison); US-IAA-0059..0061 mlhunt_ncc GIS (rivers/streams, hourly plume, soybean-acre impacts); US-IAA-0062/0063 StoryMaps.
+- **Press/oversight (2026-12-18, LEADS ONLY):** US-IAA-0064..0078 — lawmaker investigation calls (PBS/AP), Trump pause-order coverage (PBS×3/CBS/USA Today/CNN/Wikipedia; primary = Truth Social post 117667060434959655, capture BLOCKED), Earthjustice press release, independent-testing coverage (Guardian/US News/NPR/IPR), critical-angle pieces (iowa-news notification criticism; TIME/DOJ slug), data-access guide (Gazette).
+
+**Forensic analysis of raw data + internal-document mining: see `data_analysis_findings.md` (F-1..F-12) — Xact nonzero readings vs "zero detection" narrative, post-shutdown readings, empty EPA results services, approval-memo admissions (emission factor 1.00; Census Tract 7 carve-out "widening the Permittee's zone of opportunity"), oral permit modifications + notification downgrade + sampling-scope change, quantity variance, oversight activity.**
 
 ## 4. Open actions
 
 1. ~~Capture raw monitoring datasets~~ **DONE 2026-12-18** [US-IAA-0050..0055]; remaining: re-query water layer when "remaining data pending" is published; analyze Xact raw series vs standards.
 2. FOIA/records matrix execution (see `02_Discovery_and_Evidentiary/foia_matrix.csv`) — esp. administrative record (court-filed by Dec 29, 2026), modeling reports, Final Impact Area Report (due ~Dec 25, 2026 per permit § IV.Q.2), Dec 4 modification approval materials.
-3. Monitor docket 75150222 for AR filing + briefing (deadlines per US-IAA-0018).
+3. Monitor docket 75150222 for AR filing + briefing (deadlines per US-IAA-0018); checked 2026-12-18 — no new entries (last filing 12-07).
 4. Optional: capture Army Nov 15 advisory via authenticated browser session if the original-notification theory needs it (content substantially quoted in US-IAA-0010).
 5. Human/legal sign-off gate before any `VERIFIED` status or filing use.
+6. **NEW (investigative round 2026-12-18):** OCR US-IAA-0037 (Dec-4 modification approval memo, image-only) to pin down oral-modification scope changes (V-14/V-16); EJ/demographic analysis of Census Tract 7 (V-22); research NEPA posture (V-18), CERCLA reporting (V-20), RCRA §7002 citizen-suit preservation (V-21); identify congressional sponsor letters + file/track EPA OIG & DoD IG complaints (V-25); Truth Social post capture via desktop browser (F-9); social-platform community testimony collection when browser access permits (F-11); verify mlhunt_ncc plume-polygon provenance before any evidentiary use (F-7).
 
 ## 5. Guardrails
 

@@ -1,7 +1,7 @@
 # MASTER CHAIN OF CUSTODY LOG — IAAAP Lead Azide (Current-Events Track)
 
 **Repo:** `current-north-america-us-ia-middletown-lead-azide-detonation`  
-**Log generated:** 2026-12-18T19:28:05Z  
+**Log generated:** 2026-12-18T20:08:46Z  
 **Classification:** PUBLIC RECORD EVIDENCE — PENDING LEGAL REVIEW
 
 Statuses in this log are **honest capture statuses** — nothing is marked "Verified Authenticated"; `VERIFIED` requires human/legal sign-off per `GOVERNANCE.md`. Press captures are LEADS only (see CONTRIBUTING.md).
@@ -222,6 +222,8 @@ Statuses in this log are **honest capture statuses** — nothing is marked "Veri
 | `2026-12-19T03:30:00Z` | `03_Evidentiary_Exhibits/Immutable_Ledger/US-IAA-0210_epa_emergency_permit_0159_OCR_derived_text.txt` | `b8c1d47bb6660e5c1873eb0b105203fe4d30d480572a6394e7249fd15ecccf4b` | 50,126 | US-IAA-0210 | Captured — pending legal review | Automated capture pipeline (human/legal sign-off pending) |
 | `2026-12-19T04:15:00Z` | `03_Evidentiary_Exhibits/Immutable_Ledger/US-IAA-0211_usace_fusrap_info_paper_iaaap_fy24.pdf` | `7b8e14ebb86cd2c9e8144ea0c8add6e5331afb8c7673431aeacb894d86ca76c1` | 187,582 | US-IAA-0211 | Captured — pending legal review | Automated capture pipeline (human/legal sign-off pending) |
 | `2026-12-19T04:15:00Z` | `03_Evidentiary_Exhibits/Immutable_Ledger/US-IAA-0212_usace_fusrap_feasibility_study_2011_532pp.pdf` | `9a93bfab93182c80c52cce06f7c0217ee044d2f8decad641ed7dccbc1df7ce4c` | 63,337,562 | US-IAA-0212 | Captured — pending legal review | Automated capture pipeline (human/legal sign-off pending) |
+| `2026-12-19T05:15:00Z` | `03_Evidentiary_Exhibits/Immutable_Ledger/US-IAA-0213_latimes_ap_jan23_2000_anderson_security_guard_nhl.html` | `bc3c39d98ff92e3516bb6bed419b8d2b8e6895746399fa218eef8a1080163ea0` | 526,326 | US-IAA-0213 | Captured — pending legal review | Automated capture pipeline (human/legal sign-off pending) |
+| `2026-12-19T05:15:00Z` | `03_Evidentiary_Exhibits/Immutable_Ledger/US-IAA-0214_radioiowa_harkin_roundtable_sep1999.txt` | `9651474edc3fd6dd2600cc20fe326b38f07cf8192faf240bf45f1d2284ec85b7` | 991 | US-IAA-0214 | Captured — pending legal review | Automated capture pipeline (human/legal sign-off pending) |
 
 ## Non-evidence repository files
 Repo-wide file hashes (including this log, knowledge base, pipeline, governance docs) are maintained in `VERIFICATION_KEYS/sha256_manifest.txt`. Evidence rows above are additionally cross-checked against that manifest.

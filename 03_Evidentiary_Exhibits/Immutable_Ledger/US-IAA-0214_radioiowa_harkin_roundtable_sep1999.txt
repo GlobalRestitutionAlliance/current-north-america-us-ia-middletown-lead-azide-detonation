@@ -1,0 +1,13 @@
+=== CAPTURE METADATA ===
+Title: Harkin to discuss nuclear program in Burlington
+Author: Radio Iowa (by admin)
+Published: Sep 11, 1999
+URL: https://www.radioiowa.com/1999-09-11/harkin-to-discuss-nuclear-program-in-burlington/
+Captured: 2026-12-19 (UTC) via user's browser (Brave), top-level navigation + document.body.textContent
+Method note: urllib direct fetch returned HTTP 403 even with Sec-Fetch headers; captured via top-level navigation + textContent. Article body captured; site chrome trimmed.
+=== END METADATA ===
+
+Harkin to discuss nuclear program in Burlington
+by admin | Sep 11, 1999
+
+Iowa Senator Tom Harkin is holding a roundtable discussion today at the Iowa Army Ammunition Plant in Burlington. Harkin says he has been concerned about employees of the plant since learning about its role in making nuclear weapons. Harkin, a democrat, says he is trying to get federal officials to help with the situation. Harkin says the plant manufactured nuclear weapons from 1947 to 1975.

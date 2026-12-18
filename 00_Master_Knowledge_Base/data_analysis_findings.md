@@ -494,3 +494,32 @@ Off-post drinking-water impacts resolved via alternative-water connections; on-p
 - Soil alternatives documented: **Alternative 1, No Action for Soil**; **Alternative 2, Land Use Controls for Soil** ("one of the least costly alternatives because the contaminated soil would be left on-site. Five-year reviews would be conducted, pursuant to [CERCLA]..."); Alternative 3, Excavation with Off-Site Disposal; the ROD's selected Alternative 4 developed from this study.
 - Technical anchors: DU RI soil screening level **56 pCi/g**; DU soil remediation goal **150 pCi/g**; FS-12 Area DU sampling appendix with station-level data (IAAP116xxx).
 - **Remediation-chain now complete and primary-sourced:** FS (Apr 2011) → ROD (Sep 2011, 0171) → RD/RAWP (2013) → FSA remediation (Apr 2014–) → FS 1-2/3-4-5/9-10-11-12/14 remediated → PRAR/FSSE with regulators (Mar 2023, 0192) → FY24 status (0211) → DOE-LM long-term management (2028 per FY24 paper).
+
+## F-31. Round-21: the Anderson record is anchored + the secrecy-fight timeline extends to Sep-1999 (2 captures)
+
+**Corpus:** US-IAA-0213 (LA Times/AP, Jan 23, 2000) + US-IAA-0214 (Radio Iowa, Sep 11, 1999).
+
+### Anderson — primary published record (0213)
+The Barn Raising/FWP "retired security guard" origin story (A-54, previously "primary records not captured") is now anchored to a published wire record:
+- **Role/duties:** "shift commander for the plant's security department... worked there from 1968 to 1973"; "Several times a week... climbed aboard the trains and trucks arriving at the plant... record the serial numbers of the nuclear material."
+- **PPE (verbatim):** "they wore only military police uniforms with steel-toed shoes. **No masks. No lead-lined suits.**" — and the reassurance he recalls: "'it'll be all right. There's no risk. It's all protected.'"
+- **Disease:** "In 1988, 15 years after leaving the plant, Anderson was diagnosed with **non-Hodgkin's lymphoma**."
+- **Cluster:** "three others on the security force were later diagnosed with the same type of cancer: **Edmund 'Sonny' Rider, Ken Fairchild and Paul Cross. Rider and Fairchild died.**"
+- **Harkin letter:** "the disposal of retired weapons which were **frozen, cracked apart and burned in open-field burning methods**"; "If any radioactive material leaked from the core into the explosives, they were certainly placed into the atmosphere by burning. **I know of three dairy herds within five miles of the burning.**"
+- **Framing:** questions made public "as part of an assignment for a community college course on 'Man and the Environment'"; age 59 at publication. (Barn Raising dated the letter 1997; the article does not date it — both recorded.)
+- **V-35 mapping nuance:** non-Hodgkin's lymphoma IS within the SEC's 22 specified cancers ("lymphomas (other than Hodgkin's disease)" — 0145), but the 2005 SEC class covers **Line 1 (AEC nuclear assembly)** workers; Anderson was **security department** — class eligibility is an open question for claim mapping. The FWP presentation's surveillance-gap line (0197: "the only such workers in the nation not undergoing medical surveillance") ties to the same record.
+
+### Earliest Harkin record (0214)
+Radio Iowa **Sep 11, 1999**: Harkin holding a **roundtable AT the plant**; "the plant manufactured nuclear weapons from 1947 to 1975." This extends the documented secrecy-fight timeline back five weeks before the Oct-19-1999 "end the nuclear secrecy policy" release (0127/0148).
+
+### SMR-figures disposition (closing the V-35 open note)
+The previously recorded "UI 2010 dissertation SMRs (mesothelioma 6.20; asbestosis 9.28; lung 1.38/2.47)" **match no identified source**: not in the Mikulski dissertation (0194, captured); adjacent national literature differs (Ringen/BTMed DOE construction-craft: mesothelioma SMR 6.86, asbestosis 27.04, 2015 paper; INWORKS; female-nuclear-workers study). **Disposition: UNVERIFIED — likely a garbled secondary note from an earlier research round.** The verified UI worker-health record remains the screening/ILO/BeS literature (0194-0201) + NIOSH/SEC documents (0203-0205) + energy.gov program page (0207).
+
+### NYT original status
+Wayback snapshot **confirmed to exist** (web.archive.org/web/20261218194938/...army-lead-azide-blast.html) but fetch is rate-limited from this network (429/403). Open mirrors already captured (IPR 0182; official award record 0172). Retry deferred — logged in V-31.
+
+### Tooling notes
+- LA Times archives: urllib OK with standard headers.
+- Radio Iowa: 403 even with Sec-Fetch headers — browser innerText required (same as Jan-2000 article).
+- archive.org: rate-limited (429) — backoff/retry needed; availability API works.
+- DENIX ORAP facility PDF (IA7213820445 in filename): URL from search now 404 — relocated; lead logged, low value (content duplicative of captured sources).

@@ -12,7 +12,7 @@ Full sourced detail: `00_Master_Knowledge_Base/executive_summary_dossier.md` and
 
 ## Status
 
-**PENDING_LEGAL_REVIEW.** 49 primary-source artifacts captured, SHA-256 hashed, and indexed (`03_Evidentiary_Exhibits/CITATION_INDEX.csv`, US-IAA-0001..0049). **Nothing here is `VERIFIED`** — that requires human/legal sign-off per project guardrails. User-reported items remain labeled *user-reported/unverified* in `pipeline/`.
+**PENDING_LEGAL_REVIEW.** 55 primary-source artifacts captured, SHA-256 hashed, and indexed (`03_Evidentiary_Exhibits/CITATION_INDEX.csv`, US-IAA-0001..0055) — including the **raw monitoring datasets** behind epa.gov/IowaData (Xact air monitoring, air cassettes, soil, water, station registry; US-IAA-0050..0055). **Nothing here is `VERIFIED`** — that requires human/legal sign-off per project guardrails. User-reported items remain labeled *user-reported/unverified* in `pipeline/`.
 
 ## Structure (Cuba-parallel, adapted for current events)
 
@@ -59,5 +59,5 @@ Adaptation notes vs. historical foundation: `04_International_Tribunals/` and `0
 
 - Federal Register notice: **confirmed absent** via FR API (0 relevant docs, 2026-12-18) — negative finding recorded.
 - Army original Nov-15 advisory PDF: **BLOCKED** (api.army.mil bot protection; content quoted in opinion).
-- Raw monitoring datasets (epa.gov/IowaData): JS-shell entry captured (US-IAA-0043); raw data needs interactive/API access.
+- ~~Raw monitoring datasets (epa.gov/IowaData)~~ — **RESOLVED 2026-12-18:** raw layers captured via ArcGIS FeatureServer REST (US-IAA-0050..0055: Xact 415 records, air cassettes 39 locations, soil 61, water 77, stations 43 + viewer config). Water layer notes "remaining data pending" — re-query later.
 - Justia opinion PDF: Cloudflare-blocked; captured via CourtListener (US-IAA-0001 text + US-IAA-0010 RECAP PDF).

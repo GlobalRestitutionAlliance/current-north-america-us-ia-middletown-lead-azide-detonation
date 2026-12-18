@@ -1,7 +1,7 @@
 # MASTER CHAIN OF CUSTODY LOG — IAAAP Lead Azide (Current-Events Track)
 
 **Repo:** `current-north-america-us-ia-middletown-lead-azide-detonation`  
-**Log generated:** 2026-12-18T10:04:11Z  
+**Log generated:** 2026-12-18T10:16:00Z  
 **Classification:** PUBLIC RECORD EVIDENCE — PENDING LEGAL REVIEW
 
 Statuses in this log are **honest capture statuses** — nothing is marked "Verified Authenticated"; `VERIFIED` requires human/legal sign-off per `GOVERNANCE.md`.
@@ -57,6 +57,12 @@ Statuses in this log are **honest capture statuses** — nothing is marked "Veri
 | `2026-12-18T09:30:00Z` | `03_Evidentiary_Exhibits/Immutable_Ledger/US-IAA-0048_missouri_dnr_iowa_lead_azide_page.html` | `fff73b28b4a960d3643ba24b6eef9bbf3cef4b5d0eb6287006c4b8c8c5e1bb1f` | 128,746 | US-IAA-0048 | Captured — pending legal review | Automated capture pipeline (human/legal sign-off pending) |
 | `2026-12-18T09:30:00Z` | `03_Evidentiary_Exhibits/Immutable_Ledger/US-IAA-0049_ui_iihr_lead_azide_monitoring_results.html` | `046561b36683402c27cec610c94bdae2252922560214a9370717111203807d62` | 138,356 | US-IAA-0049 | Captured — pending legal review | Automated capture pipeline (human/legal sign-off pending) |
 | `2026-12-18T09:30:00Z` | `03_Evidentiary_Exhibits/Immutable_Ledger/US-IAA-0031_8th_cir_26-3374_ex4_second_army_letter_recap.pdf` | `5997936a6811c24aa5e28e14bbdfd52b78e6f6a2de1933000e6de7c9275d4dc0` | 1,530,898 | US-IAA-0031 | Captured — pending legal review | Automated capture pipeline (human/legal sign-off pending) |
+| `2026-12-18T11:00:00Z` | `03_Evidentiary_Exhibits/Immutable_Ledger/US-IAA-0050_epa_iowadata_xact_air_monitoring_raw.geojson` | `11e58c33b28a8abcea33063213ddb0a3dd3783e876ed363278b69b3d17b83683` | 140,553 | US-IAA-0050 | Captured — pending legal review | Automated capture pipeline (human/legal sign-off pending) |
+| `2026-12-18T11:00:00Z` | `03_Evidentiary_Exhibits/Immutable_Ledger/US-IAA-0051_epa_iowadata_air_cassette_results_raw.geojson` | `fae66a5d3b8c64176e93dd63692bd1e10b3fd456036f65a2b2d10b244557c8e9` | 9,543 | US-IAA-0051 | Captured — pending legal review | Automated capture pipeline (human/legal sign-off pending) |
+| `2026-12-18T11:00:00Z` | `03_Evidentiary_Exhibits/Immutable_Ledger/US-IAA-0052_epa_iowadata_soil_nonstructures_raw.geojson` | `da5eaf06f237f862c68434f86f7a5001c04ab00788a3855a197d046717743582` | 16,428 | US-IAA-0052 | Captured — pending legal review | Automated capture pipeline (human/legal sign-off pending) |
+| `2026-12-18T11:00:00Z` | `03_Evidentiary_Exhibits/Immutable_Ledger/US-IAA-0053_epa_iowadata_water_sampling_raw.geojson` | `2d1881616b896f2b3672294ef5f72a2fb78aa15de563073179ab525c367c69c4` | 22,057 | US-IAA-0053 | Captured — pending legal review | Automated capture pipeline (human/legal sign-off pending) |
+| `2026-12-18T11:00:00Z` | `03_Evidentiary_Exhibits/Immutable_Ledger/US-IAA-0054_epa_iowadata_air_monitoring_locations_raw.geojson` | `77150711e22ca4f9987e1460bb1e16937b917a05185e43b5d03aeb7d4c394bae` | 12,167 | US-IAA-0054 | Captured — pending legal review | Automated capture pipeline (human/legal sign-off pending) |
+| `2026-12-18T11:00:00Z` | `03_Evidentiary_Exhibits/Immutable_Ledger/US-IAA-0055_epa_iowadata_v6_viewer_webmap_config.json` | `d0abb9a37323eaf2c5663cd200720a65b868839465bdeb23ad24157887a5ca44` | 44,759 | US-IAA-0055 | Captured — pending legal review | Automated capture pipeline (human/legal sign-off pending) |
 
 ## Non-evidence repository files
 Repo-wide file hashes (including this log, knowledge base, pipeline, governance docs) are maintained in `VERIFICATION_KEYS/sha256_manifest.txt`. Evidence rows above are additionally cross-checked against that manifest.

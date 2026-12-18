@@ -1,0 +1,109 @@
+===== PAGE 1 =====
+EXHIBIT 1
+Appellate Case: 26-3374
+Page: 1
+Date Filed:12/07/2026Entry ID:5713213
+
+===== PAGE 2 =====
+REGION7ADMINISTRATOR
+LENEXA,KS 66219
+December4,2026
+MEMORANDUM
+SUBJECT:
+Approval of Modifications to Emergency Permit for Storage and Treatment of Lead Azide
+lowa Army Ammunition Plant
+17571DesMoinesCountyHighway 79
+Middletown,lowa 52638-5000
+JAMES
+Digitally signedbyJAMES
+MACY
+FROM:
+Jim Macy, Regional Administrator 
+MACY
+Date: 2026.12.04
+15:31:23-06'00'
+TO:
+RCRA Facility File
+EPARCRAIDN0.:IA7213820445
+On November 13, 2026, the EPA issued an Emergency Permit for Storage and Treatment ("Emergency
+Permit") to the U.s. Department of the Army (Army or Permittee) to store and treat lead azide—a
+hazardous waste that exhibits the characteristic of reactivity (energetic) and the characteristic of
+toxicity for lead—at the lowa Army Ammunition Plant (IAAAP) in accordance with the provisions of the
+Emergency Permit. Issuance of the Emergency Permit was authorized under 40 C.F.R.§ 270.61.
+As pre-detonation activities began, the Army provided information demonstrating that on-the-ground
+circumstances had changed or were changing, which necessitated changes to the conditions in the
+Emergency Permit. This memorandum documents oral modifications to the Emergency Permit that I
+conveyed on November 24 and 25, as permitted by 40 C.F.R. § 270.61(b)(1).
+The Emergency Permit incorporates the following modifications:
+1. In the days before the treatment activity, which occurred on Wednesday, November 25, the
+Army informed the EPA of additional mitigation measures it planned to implement at the
+location of the detonation. In addition to the construction of earthen berms, placement of
+engineered barriers, and water suppression, the Army's additional mitigation measures included
+placement of water barrel barriers and specialized absorption blocks, layering of tarps, and
+application of PFAS-free aqueous foam designed to absorb and mitigate the release of
+contaminants (like lead) to the maximum extent possible under the circumstances. On Monday,
+November 23, the Army provided EPA with material safety data sheets for the additional
+Army advised that these additional mitigation measures would provide significantly greater
+Appellate Case: 26-3374
+Page: 2
+DateFiled:12/07/2026EntryID:5713213
+
+===== PAGE 3 =====
+mitigationoftheleadrelease,andonTuesday,November24,Iapprovedoftheir
+implementation for that reason. The enhanced mitigation measures constitute a change to
+section to reflect the as-built configuration of the treatment activity.
+2. As issued on November 13, Emergency Permit Condition IV.G.1. and Appendix B required the
+Permittee to develop air dispersion and dust deposition modeling using an Emission Factor of
+1.0. As noted above, the Army undertook significant enhancements to the mitigation measures
+in the days immediately prior to the detonation. Following consultation with several explosive,
+dispersion, and modeling experts, the Army advised that these enhanced mitigation measures
+supported the use of an Emission Factor of 0.26.The Army additionally advised that an Emission
+Factor of 0.26 was more appropriate to use than an Emission Factor of 1.0 as specified in
+Appendix B, and that an Emission Factor of 0.26 maintained an element of conservatism and
+relevant dispersion maps utilizing an Emission Factor of 0.26. Based upon these substantial new
+efforts to mitigate the lead dispersion, on November 24, I approved modification of the
+Emergency Permit to allow use of anEmissionFactor of 0.26 instead of 1.0, as originally
+specifiedinAppendixB.
+48hourspriorto thedetonationand thenhourlybeginningat6hoursprior to thedetonation.
+On November 19, Acting Secretary of the Army Adam Telle postponed the detonation to
+Monday, November 23, and on that date, he further postponed the detonation to Wednesday,
+November 25. Due to the Army's sequential postponements and the high level of public
+local media outlets, I concluded that the 48-hour and hourly public notifications were no longer
+necessary. In lieu of those requirements, on November 24, I approved of the Army's issuance of
+a single updated public notification 24 hours prior to the detonation.
+4. As issued on November 13, Emergency Permit Condition IV.G.1.ii. required the Permittee to
+update and publicly distribute a final plume impact estimate based on predictive modeling
+within six hours of completion of the treatment activity. Following completion of the treatment
+condition.Considering the Army's on-the-ground observations and uniform non-detections
+reported by the EPA's off-site air monitoring assets in the hours that followed the treatment
+activity, the Army advised that using a model to create a plume impact estimate would not
+create an accurate picture for the EPA or the public. Instead, the Army proposed sharing with
+the public: 1) with respect to air dispersion, monitors had not recorded any detections of lead,
+and 2) with respect to ground deposition, soil and wipe sample results that would be published
+providing information about the actual results of the treatment activity was a more appropriate
+occurred. As such, on November 25, I approved modification of the Emergency Permit to relieve
+AppellateCase:26-3374
+Page:3
+DateFiled:12/07/2026EntryID:5713213
+
+===== PAGE 4 =====
+the Permittee of the requirement to prepare and submit a final plume impact estimate within 6
+hours of completion of the treatment activity. As explained below, this modification to the
+sampling and to otherwise implement the Closure Plan and Remediation Work Plan as required
+in Emergency Permit Conditions IV.U. and IV.X.
+5. As issued on November 13, Emergency Permit Condition IV.U.2.ii. required the Permittee to
+immediately initiate soil and wipe sampling within the area that was modeled to be impacted
+by dust-lead deposition above 100 μg/ft?. The modeled geographic scope of this requirement
+became obsolete for two reasons. First, the deletion of the Permittee's obligation to prepare
+and submit a final plume impact estimate rendered this condition unworkable as originally
+drafted.Second,in connection with a broader federal response, the EPA committed to extensive
+sampling of certain potentially affected properties. For these reasons, I approved modification
+of this permit condition to compel post-detonation sampling in areas affected by the detonation
+and require that the Army's response be based on EPA sampling data as well as any other
+applicable sampling data collected by the Army.
+I have instructed my staff to implement these modifications in a revised Emergency Permit in
+coordination with the Permittee. Except as expressly noted in this memorandum, all other conditions of
+the Emergency Permit are unchanged.
+Appellate Case: 26-3374
+Page:4
+Date Filed:12/07/2026 Entry ID:5713213

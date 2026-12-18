@@ -45,18 +45,26 @@
 - **Notification mechanics**: succeeding permits noticed "by a legal notice published in the **Hawk Eye newspaper**" (local paper) + AR availability (40 C.F.R. § 270.61(b)(5), § 124.18(c)).
 - **Litigation relevance (V-17):** the memo's own words ("widening the Permittee's zone of opportunity," "operational flexibility") are potent arbitrary-and-capricious exhibits — the protection list was drawn to accommodate the Army. Pair with V-22 (EJ: who lives in Tract 7?) and V-05 (military-function exception).
 
-## F-6. Oral permit modifications before/after the detonation (V-14, V-15, V-16)
+## F-6. Oral permit modifications before/after the detonation (V-14, V-15, V-16) — NOW FULLY DOCUMENTED VIA OCR
 
-**Sources:** US-IAA-0036 (modification notice, 12-07-2026, full text mined), US-IAA-0037 (12-04 approval memo — scanned, no text layer; OCR needed).
+**Sources:** US-IAA-0036 (modification notice, 12-07-2026, full text mined), US-IAA-0037 (12-04 approval memo — image PDF; **OCR completed 2026-12-18** via pymupdf 250-DPI render + RapidOCR ONNX → US-IAA-0079 derived text; authoritative text remains the 0037 image).
 
 - Detonation performed "under the terms of the Permit challenged in this case and under **several oral modifications** to the Permit issued under **40 C.F.R. § 270.61(b)(1)**, as documented in the attached approval memorandum."
-- Modifications included: **reducing public notification "to a single 24-hour notice prior to the detonation"** — explicitly addressing "the Army's sequential postponements … and substantial public attention … coverage in both national and local media outlets."
-- "**On November 25, EPA orally approved modifications to the Permit after the Army performed the controlled detonation**" (based on air sampling + Army observations), and "**orally approved a modification to change the geographic scope of required post-detonation soil and dust wipe sampling**" (original scope → modified scope comparison requires the 12-04 memo; US-IAA-0037 is image-only).
-- **Litigation relevance:** strongest procedural cluster surfaced by this investigation — oral amendment of a permit, after-the-fact ratification, notification downgrade, and post-hoc sampling-scope change are classic arbitrary-and-capricious / ultra vires targets on the merits record (stay ruling never reached them).
+- Macy memo (OCR) documents **five modifications**, "conveyed on November 24 and 25, as permitted by 40 C.F.R. § 270.61(b)(1)":
+  1. **Additional mitigation measures** (water barrel barriers, specialized absorption blocks, tarps, **PFAS-free aqueous foam**) — MSDS provided Nov 23; "**on Tuesday, November 24, I approved of their implementation**" on the Army's advice that they "would provide significantly greater mitigation of the lead release."
+  2. **Emission Factor 1.0 → 0.26** (approved Nov 24) — see F-13.
+  3. **Notification reduction** — 48-hour + hourly notices dropped; "**on November 24, I approved of the Army's issuance of a single updated public notification 24 hours prior to the detonation**"; stated reasons: Acting Secretary **Adam Telle's sequential postponements (Nov 19 → Nov 23 → Nov 25)** + "the Army's sequential postponements and the high level of public [attention] … local media outlets."
+  4. **Final plume impact estimate (6-hr post-treatment) relieved — Nov 25 (after the detonation)** — citing "the Army's on-the-ground observations and **uniform non-detections** reported by the EPA's off-site air monitoring assets"; Army advised a modeled estimate "would not create an accurate picture." See F-14.
+  5. **Sampling geographic scope changed** — modeled >100 µg/ft² scope "became obsolete" (final-estimate deletion + "EPA committed to extensive sampling"); replaced with "post-detonation sampling in areas affected by the detonation," Army response to be based on EPA sampling data.
+- Memo closes: "I have instructed my staff to implement these modifications in a revised Emergency Permit … **Except as expressly noted in this memorandum, all other conditions of the Emergency Permit are unchanged.**"
+- OCR gaps (honest record): some run-together words; one missing section number in modification 1 ("a change to [___] section"); one garbled fragment at the modification-3 transition. Derived text is for search/analysis; citations should verify against the 0037 image.
+- **Litigation relevance:** strongest procedural cluster in the file — oral amendment, after-the-fact ratification, notification downgrade, post-hoc waiver + sampling-scope change are classic arbitrary-and-capricious / ultra vires targets on the merits record (stay ruling never reached them). The revised Emergency Permit staff were instructed to implement **does not appear in the public record yet — obtain it (FOIA/AR)**.
 
-## F-7. Third-party independent modeling & impact GIS (V-28)
+## F-7. Third-party independent modeling & impact GIS (V-28) — PROVENANCE CHAIN RESOLVED
 
 **Sources:** US-IAA-0058 (NOAA HYSPLIT model, j_mayhew1.ssu), US-IAA-0059/0060/0061 (mlhunt_ncc GIS: rivers/streams, hourly plume, soybean acres), US-IAA-0062/0063 (StoryMaps).
+
+**Provenance resolution (2026-12-18, from captured StoryMap item-data):** US-IAA-0062 ("To Detonate or Not?") **builds directly on the HYSPLIT model** (US-IAA-0058: "Modeled Lead Fallout Plume, Iowa Army Ammunition Plant time animation hourly" + homelandsecurity.iowa.gov resources; stated purpose: "identify areas within the plume region, and call for greater transparency"). US-IAA-0063 cites USA Today's "10,000 Pounds" reporting and an army.mil/asc URL (its referrer tag indicates ChatGPT-assisted sourcing). **The mlhunt_ncc plume polygons in 0059–0061 are therefore most plausibly HYSPLIT-derived (or Army-forecast-derived) — chain: NOAA HRRR weather + assumed 380 kg release → HYSPLIT model (j_mayhew1.ssu) → StoryMap/GIS analyses (mlhunt_ncc).** Caveat stands: modeled estimates, not measurements; plume-basis confirmation should precede any evidentiary use.
 
 - **HYSPLIT run**: independent simulation of the 11-25 detonation using real NOAA HRRR weather, **assumed release 380 kg lead**, 12 hourly air-concentration + 48 deposition layers, **plus Army forecast deposition/plume layers for comparison**. Owner's own banner: "MODELED ESTIMATE. NOT MEASURED DATA." The 380 kg assumption (~8% of the ~4.5–5 t lead-azide mass as Pb) vs. the permit's 100%-release emission factor is a direct comparison hook for merits briefing.
 - **mlhunt_ncc package** (modified 12-03..12-06): 64 rivers/streams clipped by the plume; 14 hourly plume snapshots; USDA census soybean × plume tract intersections + per-tract intersection percents — agricultural/waterway damages-theory raw material. **Caveat:** plume-polygon provenance not stated in item metadata — verify before evidentiary use.
@@ -78,11 +86,15 @@
 - PBS quotes the order directly: "…have ordered the military not to do so until such time as the 8th Circuit agrees that we can go [forward]…" (US-IAA-0066).
 - **Status upgrade:** V-13 moved from USER-REPORTED → PRESS_CORROBORATED_PRIMARY_PENDING. The "Gov-elect Sand sign-off" condition remains user-reported only (no captured source).
 
-## F-10. Oversight activity is live (V-25)
+## F-10. Oversight activity is live — and the Army has confirmed an investigation (V-25)
 
-**Sources:** US-IAA-0064 (PBS/AP, 12-01), US-IAA-0071 (NPR), US-IAA-0073 (TIME).
+**Sources:** US-IAA-0064 (PBS/AP, 12-01), US-IAA-0071 (NPR), US-IAA-0073 (TIME), US-IAA-0080 (Bell/Sorensen congressional press release), US-IAA-0081 (WCVB), US-IAA-0082 (Iowa Capital Dispatch), US-IAA-0083 (Stars and Stripes).
 
-- Lawmakers "called for an investigation into what they described…" (PBS/AP headline + AP copy); Sand called for investigation re transparency (NPR). TIME slug references DOJ. **Action:** identify sponsor letters (Congress), file/track EPA OIG + DoD IG complaints, monitor for announced investigations.
+- **Sen. Tammy Duckworth (D-IL) initiated requests for the inspectors general of the Army, DoD, and EPA** (Stars and Stripes; "safely store, manage and dispose of explosive material" language quoted).
+- Letter signatories (six current/incoming): **Sen.-elect Josh Turek (IA), Rep.-elect Christina Bohannan (IA), outgoing Sen. Dick Durbin (IL), Sen.-elect Juliana Stratton (IL), Rep. Eric Sorensen (IL)**; PBS notes **no Republicans signed** the Duckworth letter.
+- **Separate bipartisan letter** (Rep. Bell + Rep. Sorensen, bell.house.gov press release — quasi-primary) **demanding an urgent briefing from Acting Secretary of the Army Adam Telle** following the ~9,500-lb detonation. (Letter PDF itself not yet captured; "Bell" first name/district to be identified.)
+- **WCVB: "Army confirms investigation into events leading up to Iowa lead azide detonation"** — investigating command/scope not yet identified in captured coverage. **Action:** track for Army/IG releases; FOIA-IG channels for investigation records; identify whether this is the Duckworth-requested IG probe or an internal Army command investigation.
+- Sand called for investigation re transparency (NPR); TIME slug references DOJ.
 
 ## F-11. Social-platform sweep — BLOCKED (documented attempt)
 
@@ -92,6 +104,23 @@
 ## F-12. Press captures blocked (documented)
 
 - **Politico** (403), **AP News** (403) — retry failed with alternate UA/headers/referer. The AP stories are mirrored/cited via PBS (captured) and Wikipedia (captured); loss is minor.
+
+## F-13. Emission Factor 1.0 → 0.26 the day before the detonation (V-30)
+
+**Sources:** US-IAA-0079/0037 (Macy memo, modification 2), US-IAA-0029 (Nov-13 approval memo), US-IAA-0044 (Nov-24 public deposition map), US-IAA-0050 (raw Xact).
+
+- Nov-13 memo: modeling "must be calculated using an **Emission Factor of 1.00** … assumes **100 percent of lead content will be released**"; EPA+Army experts "agree that this is an **overly conservative** assumption," retained due to "technical uncertainty."
+- Macy memo (modification 2, approved **Nov 24**): after "consultation with several explosive, dispersion, and modeling experts," the Army advised the enhanced mitigation "supported the use of an **Emission Factor of 0.26**," and that 0.26 "maintained an element of conservatism"; Macy "approved modification of the Emergency Permit to allow use of an Emission Factor of 0.26 instead of 1.0."
+- **The public map released Nov 24 (US-IAA-0044) already carries "Mitigated 0.26 Dispersion / Mitigated 0.26 Deposition"** — i.e., the notification maps the public saw used the reduced (74%-lower) release assumption.
+- **Open questions for AR/briefing:** who computed/validated 0.26; how "conservatism" was quantified against the 100%-release baseline; whether notification adequacy (single 24-hour notice) was assessed against the reduced-EF map; interaction with modification 3 (notification downgrade) — same day, same memo.
+
+## F-14. Final plume estimate waived citing "uniform non-detections" vs raw-data nonzero readings (V-29/V-30)
+
+**Sources:** US-IAA-0079/0037 (modification 4), US-IAA-0050 (raw Xact layer), US-IAA-0004 (EPA cassette release), US-IAA-0038/0039 (EPA monitoring releases).
+
+- Modification 4 (approved **Nov 25**, after the detonation) relieved the permit's requirement for a **final plume impact estimate within 6 hours**, citing "the Army's on-the-ground observations and **uniform non-detections** reported by the EPA's off-site air monitoring assets in the hours that followed."
+- **Cross-reference (F-1):** the public raw Xact layer shows **21 nonzero readings within the 30-hour window EPA described as "0.0 µg/m³"** (max 0.010228 µg/m³ at AS04 ~1h post-detonation), plus 10 readings after the claimed deactivation. All values are ≪ NAAQS and laboratory cassettes were 39/39 NON DETECT — but the waiver rationale's "uniform non-detections" characterization sits in tension with EPA's own published raw layer.
+- **Neutral framing:** whether "non-detect" (instrument/laboratory MDL language) and "nonzero raw readings" are reconcilable is a technical question for experts; the tension is documented, not resolved. Relevant to merits briefing, AR completeness (what monitoring data goes into the AR filed 12-29?), and any expert crossamination.
 
 ## Analysis hygiene notes
 

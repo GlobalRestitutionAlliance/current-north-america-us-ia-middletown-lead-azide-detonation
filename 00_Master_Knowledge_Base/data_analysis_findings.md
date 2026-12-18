@@ -313,3 +313,27 @@ Official X URL **x.com/SecArmy/status/2123574872559493304**, posted **Nov 20, 00
 
 ### Remaining leads (blocked/uncaptured, documented)
 USACE FUSRAP CIP 2019 PDF + OU-8 ROD 2011 PDF + FS-12 globalsecurity page + UI dissertation PDFs (UT etd) + LA Times Jan-2000 + Radio Iowa Jan-2000 + DOL SEC page (FR 2005 covers) + Harkin Amendment govinfo/congress.gov original (FAS mirror captured). All 403/paywall-blocked via urllib; several browser-accessible.
+
+## F-23. Legal-framework corpus + stay disposition pinned to primary sources (Round 13)
+
+**Corpus:** US-IAA-0151..0156 (6 captures). AP tail recapture closes the 0134 truncation; opinion now held from TWO independent sources (RECAP 0010 + court server 0152).
+
+### Disposition (court-server primary, 0152)
+8th Cir., No. 26-3374, Nov 23 2026: **overlength + additional-declarations motions GRANTED; emergency motion for stay DENIED; administrative stay LIFTED.** Reasoning anchor: permitting decision "made in response to an already existing emergency situation"; no likelihood of success on the merits; other Dataphase factors do not mandate a stay. Court also found EPA "adequately incorporated safeguards" in the permit's special conditions (Section IV) and noted 40 C.F.R. § 270.61(b)(6) (Part 264 requirements apply "to the extent possible and not inconsistent with the emergency situation").
+
+### The Army's emergency-exclusion legal basis — exact provisions captured (0155/0156 + opinion quote)
+Army Nov-21 Notice (quoted in opinion): invokes the "emergency ammunitions and explosives exclusion" to perform treatment by controlled detonation "without the Emergency Permit that is challenged in this petition," citing:
+- **40 C.F.R. § 264.1(g)(8)(i)(D)** — exemption from substantive standards where there is "[a]n immediate threat to human health, public safety, property, or the environment, from the known or suspected presence of military munitions, other explosive material, or an explosive device, **as determined by an explosive or munitions emergency response specialist** as defined in 40 CFR 260.10";
+- **40 C.F.R. § 270.1(c)(3)(i)(D)** — parallel exemption from permitting requirements;
+- § 264.1(g)(8)(ii) retains compliance with applicable requirements "to the extent possible and not inconsistent with the emergency situation."
+Notice facts: temperature trigger <30°F raises explosion risk; specialist determination asserted made; Army "intends to Act on November 24, 2026."
+**Open AR/FOIA question (new):** identity, qualifications, and the written determination of the "explosive or munitions emergency response specialist" (40 CFR 260.10 definition) — not in the public record captured so far.
+
+### Doctrinal map clarified (V-18/V-20/V-21)
+- The Army proceeded under the **munitions exclusion** — NOT under RCRA § 7003 (§ 6973) agency imminent-hazard authority (0154) and not via a CERCLA § 106/121(e) pathway. § 7002 citizen-suit text (0153) captured as framework anchor; the 8th Cir. posture was **petition for review** of the emergency permit — AR research to pin jurisdiction/standing precisely.
+- **NEPA (V-18) research leads (unverified):** Litekyan v. USAF, No. 22-16613 (9th Cir. 2025) — "displacement" vs "functional equivalent" exemption doctrine. Petitioners' core claim (AP + record): EPA failed to require the Army to consider safer alternatives + inadequate notice. **Key open item:** AP quotes "the Army's environmental assessment" re no-action "severe health impacts" — implying an EA (or equivalent) exists for the detonation action; locate/capture it (FOIA target). Was NEPA applied, exempted, or skipped, and under what authority?
+- Post-detonation release-reporting (CERCLA § 102/103; EPCRA § 304) remains an open question for the record.
+
+### AP tail additions (0151 — closes 0134 truncation)
+Wally Taylor (Sierra Club legal chair): cancellation demand — "We don't want the explosion to take place at all." Alternatives (neutralizing/decomposing contents) considered per EPA/Army docs but drum-handling "would increase the probability of an accidental, fatal detonation." Army no-action claim: "sudden, uncontrolled release of vaporized lead, particulate matter, and toxic combustion gases" + "severe health impacts" (Army EA). Experts: O'Shaughnessy (UI) — contamination extent unknown; Whelton (Purdue) — acute lead-poisoning threshold. Community-capacity indicator: ISU Extension "ran out of soil test kits"; residents "deathly afraid" (Hoenig). Giehl: mitigation-detail questions unanswered even after delay — V-32 two-sided record strengthened.
+**Actors +4:** A-64 Taylor, A-65 O'Shaughnessy, A-66 Whelton, A-67 Hoenig.

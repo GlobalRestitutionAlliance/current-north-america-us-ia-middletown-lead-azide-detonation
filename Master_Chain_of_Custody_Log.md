@@ -1,7 +1,7 @@
 # MASTER CHAIN OF CUSTODY LOG — IAAAP Lead Azide (Current-Events Track)
 
 **Repo:** `current-north-america-us-ia-middletown-lead-azide-detonation`  
-**Log generated:** 2026-12-18T16:44:34Z  
+**Log generated:** 2026-12-18T16:53:15Z  
 **Classification:** PUBLIC RECORD EVIDENCE — PENDING LEGAL REVIEW
 
 Statuses in this log are **honest capture statuses** — nothing is marked "Verified Authenticated"; `VERIFIED` requires human/legal sign-off per `GOVERNANCE.md`. Press captures are LEADS only (see CONTRIBUTING.md).
@@ -158,6 +158,12 @@ Statuses in this log are **honest capture statuses** — nothing is marked "Veri
 | `2026-12-18T18:00:00Z` | `03_Evidentiary_Exhibits/Immutable_Ledger/US-IAA-0148_harkin_amendment_3762_secrecy_worker_health.html` | `b678d47058a62bba527dfe927948755841fa586df6a6ea5cf51ffd25bc665f79` | 4,136 | US-IAA-0148 | Captured — pending legal review | Automated capture pipeline (human/legal sign-off pending) |
 | `2026-12-18T18:00:00Z` | `03_Evidentiary_Exhibits/Immutable_Ledger/US-IAA-0149_harkin_govinfo_eeoicpa_testimony.html` | `e0c200a18f942048483ea0d27a552929984b9c7723ccb4b97b22c382a77f7adc` | 487,632 | US-IAA-0149 | Captured — pending legal review | Automated capture pipeline (human/legal sign-off pending) |
 | `2026-12-18T18:00:00Z` | `03_Evidentiary_Exhibits/Immutable_Ledger/US-IAA-0150_osti_orln_radiological_survey_2001_record.html` | `c25fc541c4cfabbda35482c39e2e04bd1af0680f60605eb13e035abd77ab4a7a` | 44,765 | US-IAA-0150 | Captured — pending legal review | Automated capture pipeline (human/legal sign-off pending) |
+| `2026-12-18T19:30:00Z` | `03_Evidentiary_Exhibits/Immutable_Ledger/US-IAA-0151_press_ap_postponement_nov19_full_recapture.txt` | `5b7364cc1bad3678f33596c1c1b6e51c77c1ef12ce867ffb796b17d867f115c0` | 8,059 | US-IAA-0151 | Captured — pending legal review | Automated capture pipeline (human/legal sign-off pending) |
+| `2026-12-18T19:30:00Z` | `03_Evidentiary_Exhibits/Immutable_Ledger/US-IAA-0152_8th_cir_26-3374_opinion_court_server_pdf.pdf` | `f348d11b8a2e8e64a59e87d8d5ac0f35160f7475a5301a54074c588ce56e7aea` | 69,695 | US-IAA-0152 | Captured — pending legal review | Automated capture pipeline (human/legal sign-off pending) |
+| `2026-12-18T19:30:00Z` | `03_Evidentiary_Exhibits/Immutable_Ledger/US-IAA-0153_42usc6972_rcra_citizen_suits_cornell.html` | `de0b00ea1c55b97f7fd34e36fe629152be4d9e64fe5f204ef90df7e8027cf146` | 70,307 | US-IAA-0153 | Captured — pending legal review | Automated capture pipeline (human/legal sign-off pending) |
+| `2026-12-18T19:30:00Z` | `03_Evidentiary_Exhibits/Immutable_Ledger/US-IAA-0154_42usc6973_rcra_imminent_hazard_cornell.html` | `8eeedb536c5588fe3c2c0a857ff70cb02e00a9421e9b6f8a0c8bb878f8bec66e` | 51,692 | US-IAA-0154 | Captured — pending legal review | Automated capture pipeline (human/legal sign-off pending) |
+| `2026-12-18T19:30:00Z` | `03_Evidentiary_Exhibits/Immutable_Ledger/US-IAA-0155_40cfr264.1_ecfr_current_munitions_exemption.html` | `3e36851bb9fe64f1457dce4ae10827b0849c41c0d3a2e0716f3fbee36928311d` | 111,308 | US-IAA-0155 | Captured — pending legal review | Automated capture pipeline (human/legal sign-off pending) |
+| `2026-12-18T19:30:00Z` | `03_Evidentiary_Exhibits/Immutable_Ledger/US-IAA-0156_40cfr270.1_ecfr_current_permit_exemption.html` | `f1591a421f9e288963e317936b275e65c195be9ec8cb93f700fab2fc25c530c4` | 115,546 | US-IAA-0156 | Captured — pending legal review | Automated capture pipeline (human/legal sign-off pending) |
 
 ## Non-evidence repository files
 Repo-wide file hashes (including this log, knowledge base, pipeline, governance docs) are maintained in `VERIFICATION_KEYS/sha256_manifest.txt`. Evidence rows above are additionally cross-checked against that manifest.

@@ -1,12 +1,12 @@
 # MASTER CHAIN OF CUSTODY LOG — IAAAP Lead Azide (Current-Events Track)
 
 **Repo:** `current-north-america-us-ia-middletown-lead-azide-detonation`  
-**Log generated:** 2026-12-18T17:57:34Z  
+**Log generated:** 2026-12-18T18:02:49Z  
 **Classification:** PUBLIC RECORD EVIDENCE — PENDING LEGAL REVIEW
 
 Statuses in this log are **honest capture statuses** — nothing is marked "Verified Authenticated"; `VERIFIED` requires human/legal sign-off per `GOVERNANCE.md`. Press captures are LEADS only (see CONTRIBUTING.md).
 
-> **Split-mirror note:** US-IAA-0165 (190,783,224 B combined; sha256 `bbe76b46811b6d201fdb4558c18ada0e296120b1993eb924a1aaf3d9f505a3ce`) is mirrored as `.part1` (95,000,000 B) + `.part2` (95,783,224 B) + `SPLIT_NOTE.md`; the row below indexes part1. Reassembly + combined-hash verification documented in the SPLIT_NOTE (GitHub 100 MB limit; LFS verify endpoint unreachable from capture network 2026-12-18).
+> **Split-mirror note:** US-IAA-0165 (combined 190,783,224 B; sha256 `bbe76b46811b6d201fdb4558c18ada0e296120b1993eb924a1aaf3d9f505a3ce`) is mirrored as three indexed files: US-IAA-0165 (.part1, row below indexes part1), **US-IAA-0168** (.part2), **US-IAA-0169** (SPLIT_NOTE.md). Reassembly + combined-hash verification documented in the SPLIT_NOTE (GitHub 100 MB limit; LFS verify endpoint unreachable from capture network 2026-12-18).
 
 | Timestamp (capture, UTC) | File (repo-relative) | SHA-256 | Bytes | Citation ID | Status | Certifying Authority |
 | :--- | :--- | :--- | ---: | :--- | :--- | :--- |
@@ -177,6 +177,8 @@ Statuses in this log are **honest capture statuses** — nothing is marked "Veri
 | `2026-12-18T22:30:00Z` | `03_Evidentiary_Exhibits/Immutable_Ledger/US-IAA-0165_epa_final_emergency_permit_application_cui.pdf.part1` | `5f838b7299a5941d217efb7f39818b6544de6cb187879c187e2cf8d0d42a935e` | 95,000,000 | US-IAA-0165 | Captured — pending legal review | Automated capture pipeline (human/legal sign-off pending) |
 | `2026-12-18T22:30:00Z` | `03_Evidentiary_Exhibits/Immutable_Ledger/US-IAA-0166_epa_final_emergency_permit_application_cui_TEXT.txt` | `76acb6df64e9378cf5674bf7c61115496e0271bb29c2f771a4ce32f0cf900d54` | 300,918 | US-IAA-0166 | Captured — pending legal review | Automated capture pipeline (human/legal sign-off pending) |
 | `2026-12-18T22:30:00Z` | `03_Evidentiary_Exhibits/Immutable_Ledger/US-IAA-0167_census_acs2023_desmoines_county_tract_extract.txt` | `bfee2d66bfb523b1a34179b8623c5b312d44d849c9bec50bc24780f0301a83f1` | 2,617 | US-IAA-0167 | Captured — pending legal review | Automated capture pipeline (human/legal sign-off pending) |
+| `2026-12-18T22:30:00Z` | `03_Evidentiary_Exhibits/Immutable_Ledger/US-IAA-0165_epa_final_emergency_permit_application_cui.pdf.part2` | `59fb09c001d197d8cc98cf98777eacd71ffdf4d7ae53c7ee6253e9e5dbcb522d` | 95,783,224 | US-IAA-0168 | Captured — pending legal review | Automated capture pipeline (human/legal sign-off pending) |
+| `2026-12-18T22:30:00Z` | `03_Evidentiary_Exhibits/Immutable_Ledger/US-IAA-0165_epa_final_emergency_permit_application_cui.pdf.SPLIT_NOTE.md` | `8fa2797c331f4ef6be25627c0b21338611180232467097ef2c62a7878cf2a12f` | 1,900 | US-IAA-0169 | Captured — pending legal review | Automated capture pipeline (human/legal sign-off pending) |
 
 ## Non-evidence repository files
 Repo-wide file hashes (including this log, knowledge base, pipeline, governance docs) are maintained in `VERIFICATION_KEYS/sha256_manifest.txt`. Evidence rows above are additionally cross-checked against that manifest.
@@ -185,4 +187,4 @@ Repo-wide file hashes (including this log, knowledge base, pipeline, governance 
 1. Recompute SHA-256 for any artifact: `Get-FileHash <path> -Algorithm SHA256` (or `sha256sum`).
 2. Compare against CITATION_INDEX.csv and this log.
 3. Any mismatch = quarantine + incident record (see SECURITY.md).
-4. US-IAA-0165 is split-mirrored (part1 row shown); verify via SPLIT_NOTE reassembly procedure.
+4. US-IAA-0165 is split-mirrored (0165/0168/0169); verify via SPLIT_NOTE reassembly procedure.

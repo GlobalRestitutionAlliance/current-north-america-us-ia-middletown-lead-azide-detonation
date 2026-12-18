@@ -1,12 +1,14 @@
 # MASTER CHAIN OF CUSTODY LOG — IAAAP Lead Azide (Current-Events Track)
 
 **Repo:** `current-north-america-us-ia-middletown-lead-azide-detonation`  
-**Log generated:** 2026-12-18T20:08:46Z  
+**Log generated:** 2026-12-18T20:46:54Z  
 **Classification:** PUBLIC RECORD EVIDENCE — PENDING LEGAL REVIEW
 
 Statuses in this log are **honest capture statuses** — nothing is marked "Verified Authenticated"; `VERIFIED` requires human/legal sign-off per `GOVERNANCE.md`. Press captures are LEADS only (see CONTRIBUTING.md).
 
 > **Split-mirror note:** US-IAA-0165 (combined 190,783,224 B; sha256 `bbe76b46811b6d201fdb4558c18ada0e296120b1993eb924a1aaf3d9f505a3ce`) is mirrored as three indexed files: US-IAA-0165 (.part1, row below indexes part1), **US-IAA-0168** (.part2), **US-IAA-0169** (SPLIT_NOTE.md). Reassembly + combined-hash verification documented in the SPLIT_NOTE (GitHub 100 MB limit; LFS verify endpoint unreachable from capture network 2026-12-18).
+
+> **Integrity-correction note (F-32):** US-IAA-0150's index excerpt was corrected 2026-12-19 (adversarial review): the artifact is an OSTI bibliographic record; prior excerpt overstated scope. Downstream claims re-attributed to captured artifacts or marked UNVERIFIED pending the full ORNL PDF (DOI lead).
 
 | Timestamp (capture, UTC) | File (repo-relative) | SHA-256 | Bytes | Citation ID | Status | Certifying Authority |
 | :--- | :--- | :--- | ---: | :--- | :--- | :--- |

@@ -523,3 +523,32 @@ Wayback snapshot **confirmed to exist** (web.archive.org/web/20261218194938/...a
 - Radio Iowa: 403 even with Sec-Fetch headers — browser innerText required (same as Jan-2000 article).
 - archive.org: rate-limited (429) — backoff/retry needed; availability API works.
 - DENIX ORAP facility PDF (IA7213820445 in filename): URL from search now 404 — relocated; lead logged, low value (content duplicative of captured sources).
+
+## F-32. INTEGRITY REMEDIATION — adversarial review of rounds 12-13 (BLOCKING-1 confirmed; all findings actioned)
+
+**Trigger:** adversarial-reviewer pass pinned at `667acbc` (156 citations) returned BLOCKING-1 + MAJOR-1..6 + MINOR-1..5 + NITs. Review confirmed clean: CSV mechanical integrity (all rows/hashes/ids), F-23 (round-13 corpus fully verified against artifacts), F-22 Leads 1-3 core figures (0138 screening stats; Mathes Lake 0141/0142), pipeline resolution.
+
+### BLOCKING-1 CONFIRMED by direct evidence
+27-probe grep of the actual US-IAA-0150 artifact (44,765 B OSTI record): **ZERO occurrences** of "January 6, 2000", "I-11", "I-63-6", "I-12", "I-61", "701", "No immediate threat", "phased-out", "1 July 1975", "Commitment", "Burlington", "public forum", "plutonium", "tritium", "polonium", "FS-12", "4 million grams", "3556". The round-12 excerpt had presented search-snippet-derived knowledge as captured content. **Root cause recorded plainly:** excerpt drafting conflated websearch-result knowledge with artifact content — a guardrail failure this repo's rules exist to prevent.
+
+### Corrections applied (this commit)
+1. **US-IAA-0150 excerpt rewritten** to the artifact's actual content (bibliographic metadata + verbatim abstract: survey purpose only); `page_paragraph_ref` -> "bibliographic record; full report text NOT captured — DOI lead"; quality_flag -> GOVT_REPORT_RECORD_BIBLIOGRAPHIC_ONLY; provenance carries the correction stamp.
+2. **Pipeline 0150 row rewritten** (event/next_action/notes) — claims re-attributed or marked UNVERIFIED.
+3. **Re-attribution to captured artifacts** (live tree): 701 shots / ~4,000 kg DU / 1965-73 = **0143** ("over 700 tests", ~4M grams; Nov-1969 3,556 lb) + **0170** (USACE CIP 2019) + **0186** (GlobalSecurity "several hundred feet") + **0191** (DOE "8,800 pounds... 701 hydroshots") + **0212** (FS 2011) — the 701 figure is now quintuple-sourced WITHOUT relying on 0150. Jan-6-2000 Burlington town hall + Richardson attendance = **0193** + **0149**. AEC occupancy 1947-1975 = **0133/0149/0211**. Jul-1975 Pantex move = **0138/0194**. Anderson security-guard record = **0213** (LA Times/AP).
+4. **Still UNVERIFIED pending full ORNL/TM-2000/305 PDF (DOI 10.2172/786332 = capture lead):** building-level DU results (I-11/I-63-6/I-12/I-61), "No immediate threat" conclusion, plastic-pan removal, March-2000 DOE determination, April-2001 gamma walkover, "Secretary's Commitment" language, Pu/tritium/Po-210 at Line 1. F-22 Lead 4 status downgraded to **PARTIALLY VERIFIED** by this entry (append-only; F-22 text untouched for audit trail).
+5. **MAJOR-3 (EEOICPA statutory structure):** "22 specified cancers / Part B $150K / Part E up to $250K" relabeled as **statutory background** (20 CFR Part 1101 + DOL materials = leads; DOL SEC page 403-blocked in round 12); 0145 supports ONLY the class + dates. "Burning Field B" / "Buildings 73 & 77" **withdrawn** (in no captured artifact). Yard C/G/L + FSA scope kept on 0140/0171/0211 citations.
+6. **MAJOR-4 (foia_matrix schema):** rows 001-013 `related_citation` populated from their notes' embedded citations; redundant tokens stripped from notes; trailing empty 11th column dropped (clean 10-column header).
+7. **MAJOR-5 (FOIA letters, draft v2):** application-submission + UFP-QAPP dates labeled "as reported — unverified; FOIA target"; Letter A item 2 now references the CAPTURED application (0165/0166); Dec-26/29 storage-permit expirations split to their distinct sources (0131 vs 0029); Letter B item 4 rewritten around the CAPTURED EA/FONSI (0157/0158) + DoW procedures (0189/0190) requesting the complete EA record (comments, scoping, REC 2026-09, decision document, CATEX screening confirmation); Letter B item 6 labeled press/record-identified with the decision letter as FOIA target; expedite cite marked "confirm at submission."
+8. **MAJOR-6 (A-62 Richardson):** re-cited to 0149 + 0193; "Secretary's commitment" attribution withdrawn as unverified.
+9. **MINOR-1:** US-IAA-0124 (press) removed from V-33 AND V-35 evidence_citations (remains cited in findings as press background); V-33/V-35 evidence lists updated with round-14..21 captures (0170/0186/0191/0193/0212/0213; 0194/0203-0207).
+10. **MINOR-2:** V-11 evidence_citations emptied; note points to foia_matrix.csv (25 request_ids).
+11. **MINOR-3:** pipeline queue rows with INDEXED_PENDING_REVIEW and no citation_id -> RESEARCH_QUEUE_TRACKED.
+12. **MINOR-4:** "5,684 living/locatable" RE-VERIFIED against 0138 (present verbatim — reviewer's extraction had truncated); "remedy functioning" nuance noted — 0140 poses it as a question; F-22 wording superseded by this entry; F-22 title/status overstatement corrected by this entry's downgrade of Lead 4.
+13. **MINOR-5:** custody log was already honest; index now aligned (page_paragraph_ref corrected).
+14. **NITs:** V-33 "ATSDR 2003" attribution clarified (captured docs 0170/0191/0212 internally cite ATSDR 2003; the ATSDR 2003 document itself is not separately captured — the Dec-2003 HC 0206 IS captured); FOIA expedite cite flagged for confirmation.
+
+### Review-scope note
+The review was pinned at `667acbc`; the live tree has since advanced to round 21 (CI 214). Several MAJOR items were partially mooted by later captures (e.g., the EA itself is now captured as 0157; the 701-shot figure is independently sourced five ways). The reviewer offered a re-run against the live tree — requested as a follow-up pass.
+
+### Guardrail lesson (recorded for the pipeline)
+Excerpt fields must be drafted ONLY from the artifact's own bytes. Where search-snippet knowledge is used to orient a capture, it must be labeled "via search, uncaptured" (as was done for the CIP figure in round 12's pipeline row) — never folded into an excerpt presented as "Full captured document."

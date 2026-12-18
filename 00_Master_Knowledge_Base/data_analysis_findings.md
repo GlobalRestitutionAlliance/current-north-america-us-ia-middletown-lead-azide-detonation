@@ -224,3 +224,26 @@ User manually cleared the Cloudflare challenge in the operator browser; post cap
 - RESOLVED: AP article (browser; US-IAA-0115); Politico (browser; 0116); Army Nov-19 postponement article (browser; 0117); **Army Nov-15 advisory via article version (browser; 0118) — closes the long-standing BLOCKED gap**; ABC timeline + military.com + Task&Tpurpose (urllib; 0119-0121); IowaData dashboard intro+conclusion (browser; 0122).
 - JUSTIA PDF: browser viewer loads (Cloudflare passed) but PDF bytes not extractable via eval; **RECAP copy (US-IAA-0010) is authoritative and already captured** — no evidentiary loss.
 - STILL BLOCKED (documented): api.army.mil Nov-15 PDF (HTTP 500 server-side; no Wayback; omb.report mirror 403); Bluesky SEARCH (login-gated; individual post pages render logged-out — official/witness threads already captured via post URLs); Sand FB post (400); NYT MuniRem original (paywall); army.mil AMP URL (download-abort; non-AMP works).
+
+## F-20. Community discourse, civic opposition, and the Cold War shadow (V-33 context)
+
+**Sources:** US-IAA-0123 (Bluesky search capture), US-IAA-0124 (Barn Raising investigative), US-IAA-0125 (IPR library), US-IAA-0126 (Change.org petition).
+
+### Civic opposition & community response
+- **Change.org petition** (Madeline Reddy, created **Nov 18, 2026** — before the pause order and detonation): **38,661 verified signatures** at capture; "REPUBLICANS AND DEMOCRATS BOTH OPPOSED THE DETONATION."
+- **Burlington Public Library** served as a **shelter** on Nov 25 (8:30am–Noon) — per IPR, "confusion and general confusion characterized public communication for the **ten days before** the controlled detonation," and the library sent only **one** press release when the date was finally set (US-IAA-0125). Sustainable Libraries Initiative pilot (9 Iowa libraries; Iowa the only Midwestern state).
+- Bluesky snapshot (US-IAA-0123): trust/continuing-concern posts ("Anyone still testing... or have we moved on?"), EPA-frustration replies, satire, and two leads: (a) **LoveKat "15-50 fallout near Denmark, Iowa"** + Status Coup video — UNVERIFIED community claim (Denmark ~30+ mi SW, outside the 5-mile cone; no captured measurement supports it); (b) **Rep. Miller-Meeks (R-IA) "stayed quiet on the lead azide detonation in her district"** — political lead, verify independently.
+
+### Sample-count variance (data reconciliation task for AR phase)
+- Gazette: "more than **4,300** samples before and after"; Barn Raising (EPA Nov-30): "more than **3,300** air, water, soil and dust samples **after** the detonation"; AP: "more than **1,500** before... **hundreds** after"; EPA releases cite 61 cassettes/39 locations, 114 soil/57 locations, 64+40 water. Different scopes/dates — reconcile against EPA raw data (FOIA-IAAAP-006) before any use.
+
+### The Cold War shadow (V-33 — press-sourced, ALL claims need primary verification)
+Per Barn Raising Media (Michele Evermore, Dec 2, 2026):
+- IAAAP opened **1941** (WWII weapons production); "safety issues from the start."
+- The plant "**secretly assembled nuclear weapons for decades**"; the community didn't know until the late 1990s. **1997**: former security shift manager **Bob Anderson** wrote to **Sen. Tom Harkin** (community-college assignment); Harkin staff hit "a wall of secrecy"; **DOE denied** nuclear assembly; truth surfaced via a staffer's facility tour (nuclear-weapon posters on walls).
+- "**May still be contaminated with nuclear waste.**" "Despite the completion of **FUSRAP**, the site remains an **EPA Superfund site** with a long list of dangerous chemicals onsite and a **long history of heightened illness rates in the community**, as one **University of Iowa researcher attested in 2012**."
+- Historical "**hydro shot**" accounts: workers who handled nuclear material reported a "shockingly cavalier attitude"; nuclear shrapnel would "blow at least a mile in each direction, **into populated areas**"; a **Boy Scout camp** sat on the lake between the firing site and… (article continues).
+- The November stockpile was "**known to be dangerous as far back as 2009**" — independent press corroboration of the 2009 timing in Trump's claim and AP's court-document reporting (the "improperly" characterization remains disputed).
+- Contractor: **American Ordnance LLC**. Article advocacy: enhanced protocols at weapons-manufacturing plants; oversight of the plant's "outsized influence on the area."
+
+**Relevance assessment:** (1) systemic-failure narrative — a facility with decades of contamination, worker-illness history, and a demonstrated secrecy culture produced the lead-azide crisis; (2) the secrecy pattern corroborates the notification-controversy critique (institutional transparency failures pre-date this event); (3) potential INDEPENDENT claim areas (historical contamination/Superfund/worker illness) are legally separate from detonation liability — flag for counsel, do not conflate; (4) verification queue in pipeline V-33 row: EPA Superfund file, DOE/FUSRAP records, UI 2012 letter, Harkin records, hydro-shot documentation, American Ordnance history.

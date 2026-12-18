@@ -1,0 +1,45 @@
+SOURCE: https://bsky.app/search?q=%22lead%20azide%22 (Bluesky search, user signed in)
+CAPTURE METHOD: Browser-rendered text capture via OpenCode browse extension (user's Brave browser, signed-in Bluesky session). Captured 2026-12-18 ~16:30 UTC. Post permalinks + external links extracted from the results page DOM.
+VERIFICATION: PUBLIC_CAPTURE_UNAUTHENTICATED / PENDING_LEGAL_REVIEW. Community discourse snapshot — NOT evidence of facts; testimony-sourcing and sentiment value only.
+
+--- NOTABLE POSTS (handle · age · text) ---
+@dankaszeta.bsky.social (Dan Kaszeta FRHistS) · 2d · Replied to Premium Steve: "Also, lead azide is not volatile" [technical counter-discourse]
+@rimidar.au · 4d · "The bucket is a US military psyop to distract from the thousands killed by the Iowa lead azide" [conspiratorial claim — no evidentiary value; recorded as discourse]
+@johnmlatimer.bsky.social · 23h · Replied to ProPublica: "Anyone still testing the lead azide levels from that explosion 3 weeks ago in Iowa, or have we moved on?" [trust/continuing-concern]
+@thegazette.com · 1d · "Where to find air, soil and water test results after Iowa's lead azide detonation — The EPA says it collected more than 4,300 samples before and after... The agency is posting results online." [sample-count variant: 4,300+]
+@lovekat41.bsky.social · 1d · "Iowa Lead azide results 15-50 fallout near Denmark, Iowa." + youtube.com/shorts/YSBRrJTOhks (Status Coup News: "Iowa's Lead Detonation Test We're Done Outside Of Where The Lead Plume Occurred") [COMMUNITY CLAIM of 15-50 fallout near Denmark, Iowa — unverified; video lead not captured]
+@rhetelrick.bsky.social · 2d/4d · "Decorate your tree with lead azide." / "Make sure not to decorate your Christmas tree with lead azide." [satire]
+@barnraiser.bsky.social · 32m · "Decades of worker illness and government secrets darken the history of Iowa's Army plant" → barnraisingmedia.com/lead-azide-is-just-one-chapter-of-a-toxic-history/ [LINKED ARTICLE CAPTURED SEPARATELY — see US-IAA-0124]
+@kevinleecaster.bsky.social · 2d · "I wish that this story could get the kind of attention that East Palestine and the lead azide received..." [comparative advocacy discourse]
+@dinonapolitano.bsky.social · 9d · NYT Port Neches TX chemical plant waiver article [tangential]
+@truth-n-science.bsky.social · 4d · Replied to Rachel Maddow: "the level of hypocrisy here exceeds the lead azide blowup." [discourse]
+@thizizlizreally.bsky.social · 23h · c.org/66PkHr5N8B "Please consider signing" → petition "Stop U.S. Army Hazardous Lead Azide Detonation" [PETITION CAPTURED SEPARATELY — US-IAA-0126]
+@katakateri.bsky.social · 22h · Replied to ProPublica: "Come to Iowa, where the EPA is patting itself on the back after their lead azide detonations. Please and thank you." [community frustration]
+@rotatingwobblyhat.bsky.social · 2d · "Yes, detonation of those tons of lead azide barrels in the US is an environmental disaster but..." [partially agreeing]
+@thankyouverylittle.bsky.social · 17h · Replied to Laura Belin: "Miller-Meeks stayed quiet on the lead azide detonation in her district, and didn't vote in the veto override on the Epstein Transparency 2 Act. Her final days in Congress are vividly showing her true colors!" [POLITICAL ANGLE LEAD: Rep. Miller-Meeks (R-IA) silence re district detonation]
+@johnnynoone.bsky.social · 5d · Replied to Angry: "I was wondering if it was the lead azide in Iowa." [discourse]
+@confunctionist.bsky.social · 3d · "Why does President Lead Azide want his Tweet business to own a nuclear fusion company" [satire]
+@jeffunktified.bsky.social · 1d · Replied: "This is the 'debt bomb' they're burying... Not unlike the lead azide dirty bomb they buried 20 years ago" [discourse]
+@jamespirruccello.com · 7d · Replied: "all my lead azide gone" [discourse]
+@bookowl.bsky.social (Dan Chibnall) · 3d · "My Iowa library colleagues doing the hard work... The Burlington Public Library emerged as an emergency management leader during the Army's lead azide detonation in November." → iowapublicradio.org/environment/2026-12-14/sustainable-libraries-initiative-burlington-public-climate-hazard-preparedness-response [LINKED ARTICLE CAPTURED SEPARATELY — US-IAA-0125]
+@martianmcfly.bsky.social · 2d · "I was told the midterms would be cancelled, I was told the lead azide bonb would destroy the continental United States..." [conspiratorial discourse]
+@crtbrown.bsky.social (Curt Brown) · 21h · Gazette results-link repost [dup]
+@avocadoplex.bike · 5d · "Obvs this shit never fully went away (see: blasting lead azide all over Iowa)..." [discourse]
+@taylordahlin.com · 6d · 1953 US Army cadmium spraying South Minneapolis history [historical tangential]
+@tinkeringtailortom.bsky.social · 6d · "Use the army method for dealing with lead azide" (GIF) [satire]
+@thegazette.com · 4d · "Opinion: Iowa lead azide blast highlights hazards elsewhere — As a national security scholar..." [opinion lead; full URL not captured in slice]
+[~5 more posts in slice tail not individually transcribed; full innerText length 7,612 chars]
+
+--- POST PERMALINKS (from DOM) ---
+dankaszeta 3n4qjhjregk2m | rimidar.au 3n4m6lgldls2r | johnmlatimer 3n4uvgqibhc2v | thegazette 3n4sqwk3qyh2e | lovekat41 3n4sxlkl7lc2w | rhetelrick 3n4qxvmw3ik23 | barnraiser 3n4xbd6sntg2n | kevinleecaster 3n4s7hnuagc2p | truth-n-science 3n4ltdf3pos2l | thizizlizreally 3n4uvummhik2i | kevinleecaster 3n4ku6c3q4c2p | katakateri 3n4uwbhltak27 | rotatingwobblyhat 3n4rp5xugz22a | thankyouverylittle 3n4vjpnvues2i | johnnynoone 3n4jmoqq6fc27 | confunctionist 3n4oa3ef42s2i | jeffunktified 3n4sn7bvo5s2l | jamespirruccello 3n4eukjidgc2m | bookowl 3n4pp7isjyc2a | martianmcfly 3n4s2t4idcc26 | crtbrown 3n4v344ljts2i | rhetelrick 3n4kz4tdttc2d | avocadoplex.bike 3n4ibcjc7r22v | tinkeringtailortom 3n4gwmtcivc2y | thegazette 3n4l7js36ah2d | sugarriver 3n4x4wnogzk25 | kissedbythesun 3n4xbqk6ii22e | cryptonewscompass 3n4iw6kotdb22 | thizizlizreally 3n4vftdessc2i | kglueck 3n4lnrzr3nk2j
+(permalink pattern: https://bsky.app/profile/<handle>/post/<id>)
+
+--- EXTERNAL LINKS (from DOM) ---
+thegazette.com results guide (already captured US-IAA-0076) | youtube.com/shorts/YSBRrJTOhks (Status Coup video — not captured) | barnraisingmedia.com/lead-azide-is-just-one-chapter-of-a-toxic-history/ (captured US-IAA-0124) | nytimes.com Port Neches (tangential) | c.org/66PkHr5N8B → change.org petition (captured US-IAA-0126) | apnews.com Truth Social/fusion article (tangential) | iowapublicradio.org library article (captured US-IAA-0125)
+
+--- ANALYTICAL NOTES ---
+1. Sample-count variance across sources: Gazette "more than 4,300 samples before and after"; Barn Raising (EPA Nov 30) "more than 3,300 air, water, soil and dust samples after the detonation"; AP "more than 1,500 before... hundreds after". Different scopes/dates — AR-phase reconciliation task; do not treat any as authoritative without EPA raw data (FOIA-IAAAP-006).
+2. LoveKat "15-50 fallout near Denmark, Iowa" + Status Coup video = unverified community claim; Denmark, IA is ~30+ miles SW (outside the 5-mile cone); no captured measurement supports it. Recorded as claim, not fact.
+3. Petition activity (38,661 signatures, created 11-18) predates the pause order (11-23) and the detonation (11-25) — civic opposition record spans the decision window.
+4. Miller-Meeks silence = political-accountability lead (verify independently before use).
+5. Dan Kaszeta "lead azide is not volatile" = expert-adjacent technical counterpoint; the captured record (Army/EPA/court) says "extremely sensitive to friction/shock" — the post's framing ("not volatile" vs "sensitive") is a terminology dispute; noted, not adjudicated.

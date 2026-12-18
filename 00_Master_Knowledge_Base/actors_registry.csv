@@ -1,0 +1,27 @@
+actor_id,name,role_org,role_in_event,source_citations,verification_note
+A-01,Jim Macy,EPA Region 7,Regional Administrator; permit signatory (11-13-2026); declarant re permitting decision,US-IAA-0008;US-IAA-0027;US-IAA-0026,Named in captured documents
+A-02,Lee M. Zeldin,U.S. EPA,Administrator; named respondent,US-IAA-0010;US-IAA-0016,Named in captured documents
+A-03,Patricia Murrow,EPA (LCRD Corrective Action Branch),Permit author/project manager; approval memo signer,US-IAA-0029;US-IAA-0002,Named in captured documents
+A-04,Jared Pessetto,EPA (ORC Superfund Branch),Approval memo signer,US-IAA-0029,Named in captured documents
+A-05,Eric Gorman,EPA (LCRD Corrective Action Branch Manager),Approval memo thru-line,US-IAA-0029,Named in captured documents
+A-06,Bob Jurgens,EPA (Director),Approval memo thru-line,US-IAA-0029,Named in captured documents
+A-07,Maj. Gen. Eric P. Shirley,U.S. Army Sustainment Command,Commanding general; declarant re detonation date change (11-23),US-IAA-0035;US-IAA-0005,Named in captured documents
+A-08,Col. Aaron Teller,71st EOD,Declarant re emergency exclusion/safety determination; named in Army plan,US-IAA-0022;US-IAA-0023;US-IAA-0021,Named in captured documents
+A-09,Lori McFate,Army Sustainment Command (Public & Congressional Affairs),Author of Nov-30 public safety advisory,US-IAA-0005,Named in captured documents
+A-10,David D. Mitchell / David Domagala Mitchell,DOJ/EPA counsel (respondents),Appearance + opposition filings,US-IAA-0026;US-IAA-0032;US-IAA-0036,Counsel of record per filings; appearance entry [5708081] not captured as artifact
+A-11,Thomas Cmar,Earthjustice (petitioners' counsel),Emergency motion + supplement motion signer; corporate disclosure,US-IAA-0016;US-IAA-0024;US-IAA-0015,Named in captured documents
+A-12,Thien Tam Chau,Petitioners' counsel (per clerk letter),Listed as counsel representing petitioners,US-IAA-0033,Named in captured documents
+A-13,Mark J. Thomas,Petitioners' expert declarant,Declaration re lead dispersal/exposure,US-IAA-0025,Named in captured documents
+A-14,Dr. Ranajit Sahu,Petitioners' expert declarant (academic),Declaration,US-IAA-0025,Named in captured documents
+A-15,Geoff Fruin,Petitioners' expert declarant,Declaration,US-IAA-0025,Named in captured documents
+A-16,Bobby E. Shepherd / L. Steven Grasz / Justin D. Smith,8th Cir. panel,Per curiam opinion (stay denial; motions granted),US-IAA-0010;US-IAA-0033,Named in captured documents
+A-17,Susan E. Bindler,8th Cir. Clerk of Court,Clerk letter re published opinion,US-IAA-0033,Named in captured documents
+A-18,Iowa Environmental Council (IEC),NGO petitioner,Petitioner; suit/stay motion,US-IAA-0015;US-IAA-0007;US-IAA-0006,Named in captured documents
+A-19,Sierra Club,NGO petitioner,Petitioner,US-IAA-0015;US-IAA-0006,Named in captured documents
+A-20,Kim Reynolds,Governor of Iowa,Public statement post-detonation (11-25),US-IAA-0045,Named in captured documents
+A-21,Amie Davidson,Iowa DNR Division Administrator,EPC monthly report/update re detonation (12-15 packet),US-IAA-0047,Named in captured packet text
+A-22,FEMA,Federal agency,Relocation support from 11-24; helpline; DisasterAssistance.gov,US-IAA-0005,Named in captured documents
+A-23,CDC / DTRA,Federal agencies (interagency),Health guidance / dispersion-deposition modeling,US-IAA-0005,Named in captured documents
+A-24,Donald Trump / DoD (Hegseth) / Acting Army Secretary Adam Telle,Executive branch,Reported directive re proceeding only with court approval + Sand sign-off,see pipeline V-13 row,USER-REPORTED/UNVERIFIED - no captured artifact
+A-25,Rob Sand,Gov-elect Iowa,Reported sign-off condition per user summary,see pipeline V-13 row,USER-REPORTED/UNVERIFIED - no captured artifact
+A-26,Lt. Col. Daniel Nosse,IAAAP Plant Commander,Reported plant commander role,user-provided summary,USER-REPORTED/UNVERIFIED - no captured artifact yet

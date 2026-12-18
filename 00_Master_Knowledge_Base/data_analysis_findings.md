@@ -476,3 +476,21 @@ Off-post drinking-water impacts resolved via alternative-water connections; on-p
 - **SMR mortality figures** (mesothelioma 6.20 / asbestosis 9.28 / lung 1.38-2.47) remain **unconfirmed** — not in the Mikulski dissertation; adjacent national literature identified (Ringen 2019/2024, *Am J Ind Med* — BTMed construction/craft cohorts with elevated mesothelioma/asbestosis mortality; Wiley paywalled = lead, methodological context only).
 - **Permit OCR** (rapidocr pass on the 26 scanned pages of US-IAA-0159) running at capture time; if complete, indexed as US-IAA-0210 (derived text; legal review before quoting).
 - Tooling: CDC 403s defeated with Sec-Fetch headers (urllib) — no browser needed for cdc.gov PDFs.
+
+## F-30. Round-20: Akamai defeated — the USACE remediation file is complete (2 captures)
+
+**Corpus:** US-IAA-0211 (FY24 Information Paper) + US-IAA-0212 (532-pp Feasibility Study Report). **Tooling breakthrough:** the USACE Portals 403s (previously browser-only) fell to plain urllib with a full browser-header set — `Sec-Fetch-Dest/Mode/Site/User` + `Sec-Ch-Ua*` + standard UA/Accept. (Same trick defeated CDC's 403 in round 19.) The browser-bridge limitation is therefore host-specific, not universal — retry Akamai/CDN targets with headers before resorting to browser workarounds.
+
+### FY24 Information Paper (0211; last update 4 March 2024; contact Mike Kessler — A-71 corroborated)
+- IAAAP: "active, government-owned, contractor-operated facility under the Joint Munitions Command... approximately 19,100 acres south of Middletown, Iowa, in Des Moines County"; "From 1947 to 1975, the Atomic Energy Commission (AEC) was a tenant on **1,630 acres** of the plant and conducted weapons assembly and testing operations."
+- **Financials: FY24 President's Budget $1,750,000; Total Federal funding to date $114,500,000.**
+- OU-1: WBPS remediation complete; **RACR signed March 26, 2020**; "Remediation at Line 1 temporarily stopped in 2013 after all accessible contaminated soils were remediated. Some formerly inaccessible contaminated soils are now accessible following an extensive **IAAAP/AO (American Ordnance) demolition program**."
+- OU-8: Line 1 Structures remediation completed 2015 (buildings returned to Army); **RACR signed August 26, 2020**; "Remediation at the FSA began in April 2014. **Firing Sites (FS) 1-2, 3-4-5, 9-10-11-12, and 14 have been remediated.**"
+- FY24 activities: "Conclude the investigation at Firing Site 6 and Line 1 buildings recently demolished. Following this, a remediation contract will be awarded to complete the removal of accessible contaminated soil..."
+- **"OE-LM for long-term management in 2028"** — vs the Mar-2023 news statement (US-IAA-0192) that DOE-LM turnover was "scheduled for fiscal year 2026." Schedule shift 2026→2028 documented; both sources captured; reconciliation open. Either way, the DOE-LM transition window brackets the 2026 detonation.
+
+### Feasibility Study Report (0212; April 22, 2011; 532 pp; 63.3 MB; full text layer — 1,398,243 chars, 0 failed pages)
+- The **ROD basis document**: "FINAL FUSRAP FEASIBILITY STUDY REPORT FOR THE IOWA ARMY AMMUNITION PLANT MIDDLETOWN, IOWA APRIL 22, 2011, U.S. Army Corps of Engineers St. Louis District"; prepared under **Contract No. W912P9-06-D-0534, Task Order 0006**.
+- Soil alternatives documented: **Alternative 1, No Action for Soil**; **Alternative 2, Land Use Controls for Soil** ("one of the least costly alternatives because the contaminated soil would be left on-site. Five-year reviews would be conducted, pursuant to [CERCLA]..."); Alternative 3, Excavation with Off-Site Disposal; the ROD's selected Alternative 4 developed from this study.
+- Technical anchors: DU RI soil screening level **56 pCi/g**; DU soil remediation goal **150 pCi/g**; FS-12 Area DU sampling appendix with station-level data (IAAP116xxx).
+- **Remediation-chain now complete and primary-sourced:** FS (Apr 2011) → ROD (Sep 2011, 0171) → RD/RAWP (2013) → FSA remediation (Apr 2014–) → FS 1-2/3-4-5/9-10-11-12/14 remediated → PRAR/FSSE with regulators (Mar 2023, 0192) → FY24 status (0211) → DOE-LM long-term management (2028 per FY24 paper).

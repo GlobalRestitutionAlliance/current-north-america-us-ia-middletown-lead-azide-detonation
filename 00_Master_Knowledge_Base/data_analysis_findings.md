@@ -552,3 +552,29 @@ The review was pinned at `667acbc`; the live tree has since advanced to round 21
 
 ### Guardrail lesson (recorded for the pipeline)
 Excerpt fields must be drafted ONLY from the artifact's own bytes. Where search-snippet knowledge is used to orient a capture, it must be labeled "via search, uncaptured" (as was done for the CIP figure in round 12's pipeline row) — never folded into an excerpt presented as "Full captured document."
+
+## F-33. REGISTER-REBUILD INCIDENT — pipeline rows + vector updates lost in rounds 14-21 scripts; reconstructed (Round 23)
+
+### Incident
+A status check during the 2026-12-19 session found `pipeline/current_events_iaap_lead_azide_2026.csv` frozen at **173 rows / max citation US-IAA-0164** (round-14 state) despite rounds 15-21 reporting additions, and `vector_matrix.csv` missing several round updates. Forensic confirmation:
+- `git log -- pipeline/...`: the pipeline file was touched only by rounds 12, 13, **14**, and 22 — rounds 15-21 commits never included it.
+- Script-source grep: `consolidate_round15/17/18/19/20/21.py` contain **no `PL.open("w")` or `VM.open("w")` statements** (round 16: VM write present, PL write absent; round 14: PL write present, VM write absent). The scripts appended rows/updates **in memory only** — the writes never reached disk, and every later script read the stale file.
+- Detected because the round-14 commit stat + per-file git log + live register counts disagreed with the rounds' reported totals.
+
+### What was lost vs. intact
+**LOST:** 48 pipeline rows (US-IAA-0165..0214 from rounds 15-21) + vector-matrix updates from rounds 14, 15, 17, 18, 19, 20, 21 (incl. **V-18 status** NEPA_EA_FONSI_DOCUMENTED, **V-22 status** EJ_DEMOGRAPHICS_CAPTURED, and notes on V-03/08/13/15/17/31/32/33/34/35).
+**INTACT (verified):** CITATION_INDEX (214 rows, all artifacts hash-verified), all 192 ledger artifacts, actors registry (71 actors + every round's updates), findings F-22..F-32, README, custody log, manifest. No evidence artifact or citation was ever at risk — the loss was confined to the two working registers.
+
+### Reconstruction (this commit)
+- PLM dictionaries + VM update literals were **AST-extracted verbatim** from the saved round scripts (`ast.literal_eval` for PLM; AST walk of the `for r in vm_rows` loops for status/notes/evidence_citations assignments).
+- Pipeline rows rebuilt from the intact CITATION_INDEX fields (source_name/source_url/local_artifact/sha256/citation_id) + each round's row template (date/place/harm_type/access_method per script logic); idempotent (`citation_id not already present`).
+- VM updates re-applied with marker guards (skip if the round marker already present — round 16 and round 22 updates were intact and were not duplicated); every touched vector carries a "REGISTER RECONSTRUCTION (F-33)" provenance tail.
+- Post-rebuild verification: PL row count, zero orphan citation_ids, V-18/V-22 statuses, round markers present on all ten vectors.
+
+### Process fix (binding for future rounds)
+1. Every integration script must end with **register-integrity assertions**: post-write re-read + row-count print + cross-file consistency checks (PL citation_ids ⊆ CI ids; VM statuses present; AC ids unique).
+2. The pre-commit gate gains a **register audit**: compare PL/VM/AC/CI row counts against the round's expected deltas before `git add`.
+3. Excerpt/notes discipline from F-32 also applies to register rows: never write a count into a report that was not re-read from disk after the write.
+
+### Transparency note
+Session status reports during rounds 15-21 quoted expected pipeline totals (176..221) that were never persisted; the disk state (173) was the truth until this rebuild. The CI/artifact record — the evidentiary core — was never affected. This entry is the audit trail.

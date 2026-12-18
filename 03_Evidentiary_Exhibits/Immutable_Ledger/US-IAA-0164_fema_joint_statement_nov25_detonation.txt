@@ -1,0 +1,24 @@
+=== CAPTURE METADATA ===
+Title: Joint Statement on the Controlled Detonation at the Iowa Army Ammunition Plant
+Release Date: November 25, 2026 (page last updated November 26, 2026)
+Authoring body: FEMA (joint statement: U.S. Army, HHS, EPA, ATF, FEMA, USDA)
+URL: https://www.fema.gov/press-release/20261125/joint-statement-controlled-detonation-iowa-army-ammunition-plant
+Captured: 2026-12-18 (UTC) via user's browser (Brave), document.body.textContent
+Method note: urllib direct fetch returned HTTP 403; text captured live from the page in the user's browser. Site chrome/boilerplate trimmed; statement body captured verbatim.
+=== END METADATA ===
+
+Joint Statement on the Controlled Detonation at the Iowa Army Ammunition Plant
+
+Release Date: November 25, 2026
+
+Today, the U.S. Army, HHS, EPA, ATF, FEMA, and USDA successfully carried out a controlled, mitigated detonation of the unstable lead azide at the Iowa Army Ammunition Plant in Middletown, Iowa. In one of the most complex mitigation efforts in history, our agencies coordinated at an unprecedented level and eliminated the threat posed by this decaying material. All ongoing air monitoring results available at the time of this statement show no detectable lead.
+
+The shelter-in-place order has been lifted, and Iowans in the affected area can safely resume normal activities.
+
+Our foremost priority was to protect the public from a spontaneous, uncontrolled explosion. Under the steady leadership of President Trump and White House Chief of Staff Stephen Miller, experts from our agencies jointly determined that a controlled, mitigated detonation during optimal weather conditions was the safest way to address the threat. We worked together seamlessly to plan, carry out, and monitor the situation.
+
+Our teams and resources remain on the ground. We will continue to work with state and local officials, share sampling results as they become available, and support the community and region as needed.
+
+Tags: Headquarters, Region 7, Iowa
+
+Last updated November 26, 2026

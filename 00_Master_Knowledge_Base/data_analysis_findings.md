@@ -396,3 +396,25 @@ Timeline: **Nov 25** FEMA/interagency joint statement (Army/HHS/EPA/ATF/FEMA/USD
 
 ### Extraction caveats
 ROD text extraction: 1 of 96 pages failed (pypdf LimitReachedError on a complex-font page); 251,199 chars extracted overall — content otherwise complete. fontTools warnings are cosmetic (Type1 CFF subset fonts).
+
+## F-27. User source-map harvest: official award record + fact-check ecosystem + press-conference transcript (Round 17)
+
+**Corpus:** US-IAA-0172..0185 (14 captures from the user-provided source map; official records prioritized, press/fact-check items kept as leads/maps per repo policy).
+
+### The official contract record closes a gap (0172)
+USAspending.gov API record for **W519TC26C0011**: "LEAD AZIDE NEUTRALIZATION AT IOWA ARMY AMMUNITION PLANT"; DEFINITIVE CONTRACT (DOD); **total obligation $30,300.00** (base + options; **outlay $0 recorded**); **signed 2026-03-26**; **POP 2026-03-26 -> 2026-05-27** — the May-14 treatment drop falls WITHIN the performance period; recipient **MuniRem Environmental, LLC** (UEI CEKMTKX1G2Z4); **place of performance: Middletown, Des Moines County (FIPS 057), Iowa** — independently corroborating the Des Moines County identification underpinning the Tract-7 analysis (V-17/V-22). Registry's "hired Mar 25" retained alongside date_signed Mar 26 (both documented). The **"$10 million detonation" figure** (Atlanta Black Star via Wikipedia, 0177) is a DISTINCT, UNVERIFIED lead — not this vehicle.
+
+### NYT-investigation open mirrors (0182/0183/0184 — press leads)
+IPR (Nov 21) summarizes the paywalled NYT investigation (Tabuchi/Ismay): MuniRem = **Georgia company**; presented to the Army expert panel in March; **CEO Valentine Nzengung: then-Army Secretary Dan Driscoll made the final decision** to order the detonation; NYT reviewed a **contracting-officer email** stating the cancellation was "unrelated to shortcomings in its technical proposal" (corroborates the recorded email thread); Army plan included **sand-filled barriers ~two stories high + water mist**. PBS (Nov 25) carries the AP wire of detonation day. **Truthout documents Trump's Nov-23 post content**: he "ordered the military not to proceed with the detonation until both the appeals court and Gov.-elect Rob Sand agree to it"; blamed the Obama administration for improper storage; said Sand — a Democrat "who does not take office until Jan. 12" — "would be held responsible for any catastrophic explosion caused by further delays." **New fact:** Gov. Reynolds **activated the State Emergency Operations Center** (Sunday statement captured). These complement the PRIMARY pause-order capture (US-IAA-0100).
+
+### Fact-check ecosystem (0173-0176) + Wikipedia map (0177)
+Snopes: Hegseth "no-blast solution" claim **UNRATED** — contract and Nzengung (Black scientist, MuniRem founder/CEO) confirmed via spending records; Hegseth's personal dismissal unverifiable; Snopes outreach to MuniRem/EPA/Army pending; ATF declined. "Massive amount of lead azide" claim **TRUE** (68 barrels; two-detonation plan; Nov-20 date; Nov-19 Telle postponement context). "Chemicals other than lead azide" claim traced to **redacted EPA documents** (ties to the CUI/redaction governance notes). Collection page maps 5 claims. Wikipedia article ("Iowa lead azide detonation," active from Nov 24) = secondary map; its citation network is a lead-harvest source; article text treated as unverified until primary-captured.
+
+### Official data-release cadence completed (0178-0180 + prior)
+EPA NRs: **Nov-28** program update -> **Nov-29** air cassettes -> Nov-30 first soil (0161) -> Dec-2 soil data set (0162) -> **Dec-3 water data set** -> Dec-5 "not a lead deposition event" (0160). Missouri DNR portal (**0181**) = official state mirror: R7-IAAAP@epa.gov; **sampling requests to 833-649-9624**; restates the 68-drums-degraded finding.
+
+### Army pre-blast press conference transcript (0185)
+YouTube `dA-MerLI9vk` en-orig auto-caption VTT (611,835 B; captured via yt-dlp after the "en" track 429'd; android client SABR-limited; video file itself not downloaded). Content: acting assistant secretary of the Army opening; "our finest EOD group commander Adam Teller [Telle]"; an EPA representative "on behalf of Administrator Zeldin"; "a controlled, mitigated detonation of the lead azide here at Iowa Army Ammunition Plant is far preferable to..." [alternatives]; weather-pattern/forecast-based scheduling; and — at ~32:03 — **a reporter's on-record question about "the reporting on the chemical neutralization agent"** (the MuniRem thread surfaced at the pre-blast briefing); closing: information "being made available on the inter[net]...". Raw VTT preserved (rolling-duplication artifacts inherent to auto-captions).
+
+### Tooling notes (reusable)
+yt-dlp installed via `python -m pip` (2026.12.12); subtitle-only capture works for YouTube when video formats are SABR/impersonation-limited; USAspending award API (`api.usaspending.gov/api/v2/awards/<generated_unique_award_id>`) returns clean JSON without a key.

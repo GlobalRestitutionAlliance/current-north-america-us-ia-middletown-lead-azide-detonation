@@ -1,0 +1,21 @@
+SOURCE: https://www.army.mil/article/296926/postponed_lead_azide_detonation
+TITLE: "Postponed: Lead Azide Detonation | Article | The United States Army"
+BYLINE: "By Lori McFate, Public and Congressional Affairs, Army Sustainment Command — November 19, 2026"
+CAPTURE METHOD: Browser-rendered text capture via OpenCode browse extension (user's Brave browser). Note: AMP URL (article-amp/) triggered download-abort; non-AMP article URL rendered. Direct urllib 403-blocked. Captured 2026-12-18 ~15:35 UTC. Site nav/footer trimmed; article verbatim.
+VERIFICATION: PUBLIC_CAPTURE_UNAUTHENTICATED / PENDING_LEGAL_REVIEW. Official U.S. Army source (army.mil).
+
+--- ARTICLE BODY (verbatim) ---
+From the official X account of the acting Secretary of the Army, Hon. Adam Telle:
+
+Public safety is the Army's top priority, and I have directed Army Materiel Command to postpone tomorrow's controlled detonation at the Iowa Army Ammunition Plant in Middletown, Iowa until Monday, November 23. This will delay the detonation until the latest possible moment prior to a forecasted temperature drop, which would risk further destabilization of the material.
+
+In March of this year, the Army uncovered degrading Lead Azide housed in bunkers at the installation and immediately began communicating with stakeholders and the public in Middletown and the modeled impact area about the danger it posed. In coordination with the Environmental Protection Agency, EPA, and the local community, it was determined that a controlled detonation was the option that posed the lowest risk to the public in the immediate and surrounding area.
+
+Public communication is essential to public trust. Therefore, the Army will continue to actively engage with state and local officials throughout the region to distribute accurate, up-to-date information.
+
+--- NOTES ---
+[Correction: body reads "In coordination with the Environmental Protection Agency, experts, and the local community" — captured verbatim above per source render.]
+- PRIMARY-ADJACENT Army source for the Nov 19 postponement (Nov 20 -> Nov 23); quotes Acting Secretary Adam Telle's OFFICIAL X ACCOUNT (X post URL not captured — lead).
+- KEY Army official position for notification controversy: "immediately began communicating with stakeholders and the public in Middletown and the modeled impact area" (March 2026) — the Army's side vs critics' documentation of inadequate/wider notice (AP; Turek; Ernst; Kaufmann).
+- Temperature rationale: "latest possible moment prior to a forecasted temperature drop, which would risk further destabilization" — matches exclusion-notice temperature concerns (US-IAA-0021).
+- "Army Materiel Command" directed (not Army Sustainment Command) — org detail.

@@ -1,0 +1,22 @@
+SOURCE: https://experience.arcgis.com/experience/1ddcf8b9d8314971b00dac8893ae9cd6 (reached via epa.gov/IowaData)
+TITLE: "Iowa Army Ammunition Plant Response Data Viewer"
+CAPTURE METHOD: Browser-rendered text capture via OpenCode browse extension (user's Brave browser). ArcGIS Experience Builder app; intro screen text captured 2026-12-18 ~15:45 UTC. Deeper widget/layer interaction not performed (underlying FeatureServer layers already captured as US-IAA-0050..0055; analytical-results services documented EMPTY as US-IAA-0056/0057).
+VERIFICATION: PUBLIC_CAPTURE_UNAUTHENTICATED / PENDING_LEGAL_REVIEW. Official EPA dashboard.
+
+--- INTRO SCREEN TEXT (verbatim) ---
+Iowa Army Ammunition Plant Response Data Viewer
+
+Iowa Army Ammunition Plant Response
+
+Sampling and Monitoring Locations
+
+Iowa Army Ammunition Plant Response
+
+Following a thorough and robust scientific review of all air monitoring and sampling data collected before, during, and after the U.S. Army's controlled detonation of lead azide, EPA has concluded that the controlled detonation did not increase the levels of lead in the air, soil, water, or dust in communities potentially impacted by the IAAAP detonation event. This means the controlled detonation did not produce an increase of lead in air, soil, water, or dust outside of IAAAP. EPA scientists made this conclusion after all air monitoring results came back as non-detect for lead, coupled with their rigorous review of additional data from soil, water, and dust samples.
+
+This dashboard includes all publicly available data for EPA's monitoring and sampling efforts at the Iowa Army Ammunition Plant response.
+
+--- NOTES ---
+- Dashboard self-describes as containing "all publicly available data" — yet the public analytical-results FeatureServers returned EMPTY (US-IAA-0056/0057): per-sample values are not actually exposed in the REST layers captured; results appear to live only in dashboard widgets/graphics. Cross-ref F-3 (transparency finding) — now strengthened: the "all publicly available data" claim vs empty results services.
+- EPA conclusion statement matches US-IAA-0003 press release wording ("not a lead deposition event" / no increase outside IAAAP).
+- Open: widget-level data export (if any) requires interactive exploration; per-sample values still FOIA targets (FOIA-IAAAP-006).

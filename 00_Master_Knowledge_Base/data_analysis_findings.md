@@ -192,3 +192,35 @@ User manually cleared the Cloudflare challenge in the operator browser; post cap
 **Additional facts captured:** EPA issued **three emergency storage permits April–September 2026** (0107); mass variant **"around 9,700 pounds (4.4 tons)"** (Ars 0110 — adds to F-8 variance: 9,500 / 9,700 / ~10,000 / ~5 t; permit mass redacted); mitigation described as sand-filled barriers ~two stories high + water mist (0107); NYT original contract report = paywalled lead (not captured).
 
 **Blocked/lead list (documented attempts):** army.mil/article-amp/296926/postponed_lead_azide_detonation (403); NYT MuniRem report (paywall, URL not in captures); Sand FB post (400); Sand X post full text (og-meta truncation; substance via CNN/CNBC/Fox/KWQC); CNN Live blog (SSL).
+
+## F-19. Notification timeline — two-sided record assembled (V-15, V-32)
+
+**Sources:** US-IAA-0115 (AP, Nov 27), US-IAA-0117 (Army Nov-19 article), US-IAA-0118 (Army Nov-15 advisory), US-IAA-0120 (military.com 148 sq mi), US-IAA-0005 (Nov-30 advisory), US-IAA-0116 (Politico), US-IAA-0121 (T&P), US-IAA-0119 (ABC timeline).
+
+**Army-side record (official):**
+- **Nov 15 advisory (US-IAA-0118):** two detonations Nov 20 ~noon; residents asked to vacate 8am-2pm; dust "no more than one hour"; window-damage caution for Middletown City Park neighborhood; shelter at Armed Forces Reserve Center (16815 DMC HWY 34; pets welcome); "extraordinary measures... earthworks, soil wetting, and air sampling"; "permitted by the EPA under RCRA"; media advisory to view the detonation.
+- **Nov 19 postponement article (US-IAA-0117):** Telle's official X account directive — postpone "tomorrow's controlled detonation... until Monday, November 23... latest possible moment prior to a forecasted temperature drop, which would risk further destabilization"; **Army position: "In March of this year, the Army uncovered degrading Lead Azide... and immediately began communicating with stakeholders and the public in Middletown and the modeled impact area about the danger it posed"**; "In coordination with the EPA, experts, and the local community, it was determined that a controlled detonation was the option that posed the lowest risk."
+
+**Critic-side record (AP investigation, US-IAA-0115):**
+- Fall 2025: notice that plant managers intended to neutralize the stockpile "posted on a government website" — largely unnoticed.
+- **January 2026: Army working group assembled** (spent months charting a path forward) — PRE-dates the Mar-19 MuniRem panel recommendation (F-18 refinement).
+- March 2026: discovery; plant closure publicized. Mayor Johnson + residents "anything but blindsided... learned of the problem in March"; Johnson briefed by plant commander, shown bunker photos; 68 barrels "stored since being transferred there nearly two decades ago."
+- May 2026: EPA "issued public advisories about the flurry of required permitting as early as May"; EPA letter to Gov. Reynolds: notices went to Iowa's congressional delegation, state lawmakers, local officials. **Reynolds' office did not answer** whether she knew of the March shutdown/advisories.
+- Oct 15, 2026: public meeting/town hall, ~200 residents; experts outlined urgency; Army aiming for November, weather-dependent.
+- Nov 15-23: advisory (above); legal challenge delayed original Nov 20 date; Nov 19 postponement to Nov 23 (Telle); further postponement to Nov 25.
+- **Critics' core claim:** "Residents in the tiny town of Middletown... knew of the plans, but few others did — and the warnings largely failed to register with elected officials and the broader public until days before the planned detonation." Critics: Army "should have cast a wider net, providing information sooner to more downwind communities."
+- Statements: **Turek** ("inexcusable... confused, helpless, and scared"); **Ernst** (R; day before: "the military owes the people it serves more transparency, not less"; plume-range details not in community conversations); **Grassley** (R; contact since March; town hall well attended; "But it's clear it wasn't enough"); **Kaufmann** (R House Majority Leader; concerns re notification handling); some Democratic state lawmakers "blindsided." **Johnson** (Middletown): Army "did its job"; "negative social media and unconfirmed theories have made this task more complicated."
+- Escalation arc: Nov-15 neighborhood-level vacate rec -> Nov-24 FEMA-supported 5-mile-cone relocation (US-IAA-0005); modeled dust area "over 148 square miles" (military.com headline figure).
+- Post-delay safeguards: "dirt barriers, walls of water and special foam" (AP) — matches modification-1 record (US-IAA-0079: water-barrel barriers, absorption blocks, tarps, PFAS-free foam).
+
+**Corroboration of the 2009 claim (F-9 note 4):** AP: "According to court documents and briefings by federal officials, much of the lead azide stockpile had been transferred to the Iowa plant in **2009** and at the time **records showed much of the material was old and already a concern for the military**." Last water-ethanol replenishment: **September 2025** (Army officials, via AP). Crystals around lids -> containers "could not be handled or opened" (court documents, via AP). Plant operator: **American Ordnance**.
+
+**Open:** Telle's official X post (primary for postponement directive — URL lead); AP article tail (capture slice cut at "American Ordnance f"); EPA advisories "as early as May" — identify which permits/notices (FOIA-IAAAP-019 + EPA notice archive); fall-2025 government-website notice — identify site/archive (Wayback lead).
+
+### F-18 addendum (AP-sourced refinements)
+- Army working group: **January 2026** (before Mar-19 panel). Stockpile transfer to IAAAP: **2009** (court documents). Last replenishment: **Sept 2025**. Plant operator: American Ordnance. These pre-date/refine the MuniRem timeline in F-18; the "what changed" question (Mar->May) now sits inside a longer management story (2009 transfer -> years of inspections/replenishment -> Aug/Sep 2025 warnings/quote -> Jan 2026 working group -> Mar 2026 panel+hire -> May 8 detonation choice).
+
+## Gap-batch closure log (2026-12-18, operator-browser assisted)
+- RESOLVED: AP article (browser; US-IAA-0115); Politico (browser; 0116); Army Nov-19 postponement article (browser; 0117); **Army Nov-15 advisory via article version (browser; 0118) — closes the long-standing BLOCKED gap**; ABC timeline + military.com + Task&Tpurpose (urllib; 0119-0121); IowaData dashboard intro+conclusion (browser; 0122).
+- JUSTIA PDF: browser viewer loads (Cloudflare passed) but PDF bytes not extractable via eval; **RECAP copy (US-IAA-0010) is authoritative and already captured** — no evidentiary loss.
+- STILL BLOCKED (documented): api.army.mil Nov-15 PDF (HTTP 500 server-side; no Wayback; omb.report mirror 403); Bluesky SEARCH (login-gated; individual post pages render logged-out — official/witness threads already captured via post URLs); Sand FB post (400); NYT MuniRem original (paywall); army.mil AMP URL (download-abort; non-AMP works).

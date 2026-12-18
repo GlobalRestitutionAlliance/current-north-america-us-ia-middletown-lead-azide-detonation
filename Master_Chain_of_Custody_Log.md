@@ -1,7 +1,7 @@
 # MASTER CHAIN OF CUSTODY LOG — IAAAP Lead Azide (Current-Events Track)
 
 **Repo:** `current-north-america-us-ia-middletown-lead-azide-detonation`  
-**Log generated:** 2026-12-18T13:09:15Z  
+**Log generated:** 2026-12-18T13:22:50Z  
 **Classification:** PUBLIC RECORD EVIDENCE — PENDING LEGAL REVIEW
 
 Statuses in this log are **honest capture statuses** — nothing is marked "Verified Authenticated"; `VERIFIED` requires human/legal sign-off per `GOVERNANCE.md`. Press captures are LEADS only (see CONTRIBUTING.md).
@@ -122,6 +122,14 @@ Statuses in this log are **honest capture statuses** — nothing is marked "Veri
 | `2026-12-18T14:30:00Z` | `03_Evidentiary_Exhibits/Immutable_Ledger/US-IAA-0112_press_realdubuque_sand_chemical_alt_dec2.html` | `c6dec3e9c13371a36fed5e798519283913b47c6dd5afbfcd13b99c247d8b45d9` | 89,191 | US-IAA-0112 | Captured — pending legal review | Automated capture pipeline (human/legal sign-off pending) |
 | `2026-12-18T14:30:00Z` | `03_Evidentiary_Exhibits/Immutable_Ledger/US-IAA-0113_press_latimes_court_clears_nov23.html` | `5edacaf35d14cef0ee556c2a5f3398888a1acba60513bd1eedf826c39be5afb6` | 540,464 | US-IAA-0113 | Captured — pending legal review | Automated capture pipeline (human/legal sign-off pending) |
 | `2026-12-18T14:30:00Z` | `03_Evidentiary_Exhibits/Immutable_Ledger/US-IAA-0114_press_wbrz_success_criticism_nov27.html` | `01ac7fd0eb4a2ea0839a65fb93936f07d53966d839825320077d9646fe3c7d5a` | 112,928 | US-IAA-0114 | Captured — pending legal review | Automated capture pipeline (human/legal sign-off pending) |
+| `2026-12-18T15:45:00Z` | `03_Evidentiary_Exhibits/Immutable_Ledger/US-IAA-0115_press_ap_success_criticism_notification.txt` | `e3488994083aa50ae30b699840ded84d827d85c317ee63753987e2859e9855e8` | 9,650 | US-IAA-0115 | Captured — pending legal review | Automated capture pipeline (human/legal sign-off pending) |
+| `2026-12-18T15:45:00Z` | `03_Evidentiary_Exhibits/Immutable_Ledger/US-IAA-0116_press_politico_trump_hold_nov23.txt` | `1bf77cfc202b7d4ce97a092bfe2dbb88d51628bb9d851199c13f18784f5f60ad` | 2,369 | US-IAA-0116 | Captured — pending legal review | Automated capture pipeline (human/legal sign-off pending) |
+| `2026-12-18T15:45:00Z` | `03_Evidentiary_Exhibits/Immutable_Ledger/US-IAA-0117_army_postponement_article_nov19_capture.txt` | `d6961669144c8761d829c9e2bed704dbe01ee956d950ba2cb4706dacd713f9d6` | 2,731 | US-IAA-0117 | Captured — pending legal review | Automated capture pipeline (human/legal sign-off pending) |
+| `2026-12-18T15:45:00Z` | `03_Evidentiary_Exhibits/Immutable_Ledger/US-IAA-0118_army_nov15_advisory_article_capture.txt` | `99a924555830a545af4ad70d250af0d0306d143c83d2add4d5e274cd1c7dfe6d` | 3,834 | US-IAA-0118 | Captured — pending legal review | Automated capture pipeline (human/legal sign-off pending) |
+| `2026-12-18T15:45:00Z` | `03_Evidentiary_Exhibits/Immutable_Ledger/US-IAA-0119_press_abc_news_detonation_timeline.html` | `95f3581985c86df01323457112ced6b4a5d2bf249cbaae6c434dbfc74ab03396` | 217,219 | US-IAA-0119 | Captured — pending legal review | Automated capture pipeline (human/legal sign-off pending) |
+| `2026-12-18T15:45:00Z` | `03_Evidentiary_Exhibits/Immutable_Ledger/US-IAA-0120_press_military_com_evacuation_148sqmi.html` | `4f8ff5413d4e6d926b80b52bf453e789139c884b6119e65c82cf34f65622ec05` | 550,705 | US-IAA-0120 | Captured — pending legal review | Automated capture pipeline (human/legal sign-off pending) |
+| `2026-12-18T15:45:00Z` | `03_Evidentiary_Exhibits/Immutable_Ledger/US-IAA-0121_press_taskandpurpose_postponement.html` | `2374fe1279a932631da3b83e9798059ebfedd8976ccb3cee24bd9a453e1c0b92` | 136,585 | US-IAA-0121 | Captured — pending legal review | Automated capture pipeline (human/legal sign-off pending) |
+| `2026-12-18T15:45:00Z` | `03_Evidentiary_Exhibits/Immutable_Ledger/US-IAA-0122_epa_iowadata_dashboard_capture.txt` | `390c556058fbac12ac46dad07e88155772b1276caf9ef6654fe81b1e75284a2d` | 2,333 | US-IAA-0122 | Captured — pending legal review | Automated capture pipeline (human/legal sign-off pending) |
 
 ## Non-evidence repository files
 Repo-wide file hashes (including this log, knowledge base, pipeline, governance docs) are maintained in `VERIFICATION_KEYS/sha256_manifest.txt`. Evidence rows above are additionally cross-checked against that manifest.

@@ -1,0 +1,22 @@
+SOURCE: https://www.politico.com/news/2026/11/23/trump-orders-halt-on-iowa-lead-detonation-plans-01180820
+TITLE: "Trump orders hold on Army's explosive plans in Iowa"
+BYLINE: Ellie Borst; "11/23/2026 3:37 PM EST"
+CAPTURE METHOD: Browser-rendered text capture via OpenCode browse extension (user's Brave browser). Direct urllib 403-blocked; browser session succeeded. Captured 2026-12-18 ~15:25 UTC. Footer/nav trimmed; body verbatim.
+VERIFICATION: PUBLIC_CAPTURE_UNAUTHENTICATED / PENDING_LEGAL_REVIEW.
+
+--- ARTICLE BODY (verbatim) ---
+The president ordered the Army not to blow up tons of toxic bomb-making chemicals until a federal appellate court rules on the matter and Democratic Gov.-elect Rob Sand agrees.
+
+An aerial view shows homes on November 20, 2026 in Middletown, Iowa. The town, which sits on the edge of the Iowa Army Ammunition Plant, faced evacuations because the Army was planning to detonate several tons of highly-volatile lead azide at the facility. | Scott Olson/Getty Images
+
+President Donald Trump said Monday he has told the Army to pause plans to intentionally blow up approximately five tons of degrading, explosive chemicals at an Iowa ammunition plant until a federal appeals court rules on the matter.
+
+In a post on Truth Social Monday afternoon, Trump said he agrees with military experts that a planned detonation would be better than waiting and risking that the 68 barrels of lead-based chemicals could spontaneously blow up on their own. But he said he will wait until the 8th U.S. Circuit Court of Appeals rules in a case brought by environmental groups that seeks to stop the detonation.
+
+"I feel the proper course is to get rid of this longterm problem but, at the same time, have ordered the Military not to do so until such time as the Eighth Circuit agrees that we can go forward, and am further making this decision fully subject to the incoming Governor Elect, Rob Sand, agreeing to the operation," Trump wrote in the post.
+
+The Army did not immediately reply to a request for comment Monday.
+
+--- NOTES ---
+- Corroborates: pause order (Truth Social quote identical to US-IAA-0100 primary), 68 barrels, "approximately five tons," Army no-comment.
+- Timestamp detail: published 3:37 PM EST Nov 23 — opinion docketed 4:11 PM; Politico's "until a federal appeals court rules" framing was accurate at publication (pre-opinion).

@@ -1,7 +1,7 @@
 # MASTER CHAIN OF CUSTODY LOG — IAAAP Lead Azide (Current-Events Track)
 
 **Repo:** `current-north-america-us-ia-middletown-lead-azide-detonation`  
-**Log generated:** 2026-12-18T12:07:38Z  
+**Log generated:** 2026-12-18T12:55:24Z  
 **Classification:** PUBLIC RECORD EVIDENCE — PENDING LEGAL REVIEW
 
 Statuses in this log are **honest capture statuses** — nothing is marked "Verified Authenticated"; `VERIFIED` requires human/legal sign-off per `GOVERNANCE.md`. Press captures are LEADS only (see CONTRIBUTING.md).
@@ -107,6 +107,7 @@ Statuses in this log are **honest capture statuses** — nothing is marked "Veri
 | `2026-12-18T12:15:00Z` | `03_Evidentiary_Exhibits/Immutable_Ledger/US-IAA-0097_reddit_nostupidquestions_kids_thread_capture.txt` | `dd4fd0ebb0c39be684eaf605efeb64956c1495901c5cfba667c5172dd19c5df2` | 3,809 | US-IAA-0097 | Captured — pending legal review | Automated capture pipeline (human/legal sign-off pending) |
 | `2026-12-18T12:15:00Z` | `03_Evidentiary_Exhibits/Immutable_Ledger/US-IAA-0098_press_cen_acs_aftermath_better_than_anticipated.html` | `8bb37af85f834ad30e20e147205be91afbcf576704c22b47e1a16f4930b33024` | 173,740 | US-IAA-0098 | Captured — pending legal review | Automated capture pipeline (human/legal sign-off pending) |
 | `2026-12-18T12:15:00Z` | `03_Evidentiary_Exhibits/Immutable_Ledger/US-IAA-0099_usda_iowa_farmers_ranchers_resources_capture.txt` | `cf85191a3cb0c26cf97bfa8d2adab9c93860566653fac4abbcf383682a51089e` | 2,586 | US-IAA-0099 | Captured — pending legal review | Automated capture pipeline (human/legal sign-off pending) |
+| `2026-12-18T13:30:00Z` | `03_Evidentiary_Exhibits/Immutable_Ledger/US-IAA-0100_trump_truthsocial_pause_order_post_nov23_capture.txt` | `f0135510f19838016e9e693ec75d6db86b14ae4c025b60419e7c83e521ac4115` | 4,604 | US-IAA-0100 | Captured — pending legal review | Automated capture pipeline (human/legal sign-off pending) |
 
 ## Non-evidence repository files
 Repo-wide file hashes (including this log, knowledge base, pipeline, governance docs) are maintained in `VERIFICATION_KEYS/sha256_manifest.txt`. Evidence rows above are additionally cross-checked against that manifest.

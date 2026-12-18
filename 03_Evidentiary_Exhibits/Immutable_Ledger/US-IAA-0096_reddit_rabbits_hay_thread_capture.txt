@@ -1,0 +1,20 @@
+SOURCE: https://www.reddit.com/r/Rabbits/comments/1ygffmu/question_about_hay_and_the_lead_azide_explosion/
+THREAD: "Question about hay and the lead azide explosion in Iowa" — r/Rabbits, u/packersfan823, ~9d before capture (≈2026-12-09); 75 votes · 7 comments
+CAPTURE METHOD: Browser-rendered text capture via OpenCode browse extension (user's Brave browser). Captured 2026-12-18 ~12:07 UTC.
+VERIFICATION: PUBLIC_CAPTURE_UNAUTHENTICATED / PENDING_LEGAL_REVIEW. Community agricultural-livestock concern material.
+
+--- OP (verbatim) ---
+"Hello all, Is there cause for concern with sourcing hay due to the detonation of the lead azide in Iowa? They say there's nothing to worry about, but I'm naturally a skeptic. We use the Oxbow hay boxes from Chewy, for what it is worth. Thank you, and may your bunnies be happy and healthy. Rabbit tax included."
+
+--- Comments (verbatim as rendered) ---
+Kyrlen: "NOAA had sensors out at various places including airborn sensors and ground sensor stations at varying distances. As I understand it they detected almost no lead floating in the air and the ground sensors didn't really vary from their normal background levels... I think people really misunderstood what was going on there. They were providing guidelines in case something went wrong. They weren't actually expecting the lead plume. Getting a lead plume was just the worst case scenario and a risk they were planning for. The detonation occurred inside a bunker with several feet of earth on top of it specifically to prevent the lead plume."
+
+kyl792: "The main concern is root vegetables. Lead accumulates really poorly in parts of plants that aren't roots. As far as longterm exposure, the lead that has settled onto the soil won't really accumulate in the edible, above-ground parts of hay. With hay specifically, most of the impact of the lead azide explosion is going to be about hay that is already harvested and being stored nearby, the particles have settled onto the hay and farmers need to remove the topmost layer and/or blow off the particles with leafblowers so their animals don't ingest it. Future harvests have far less of a relative risk."
+
+kyl792: "Also Oxbow hay is harvested predominantly in the Northwestern region of the United States and is therefore not in range nor downwind of the explosion."
+
+Disdwarf: "Hopefully there's no paywall for this but the article below discusses what others have said, U. of Iowa scientists haven't found evidence of dangerous lead levels anywhere yet. Thankfully it looks like the added layers of preventative measures did their job. https://cen.acs.org/environmental/lead-azide-detonation-iowa-army-environmental-monitoring/104/web/2026/12" [NOTE: C&EN article — new lead, fetched separately]
+
+Racellos: "I don't have a great faith in reporting from the current US administration, but independent reporting and monitoring from the university of Iowa has shown, so far, minimal environmental impact from the explosion. Monitoring is ongoing and it's worth keeping up."
+
+EVIDENTIARY NOTE: livestock/hay surface-deposition concern = concrete agricultural-impact vector (V-28); USDA "Resources for Farmers and Ranchers In Iowa" page exists (linked by Rep. Kelly; capture BLOCKED 403 — lead).

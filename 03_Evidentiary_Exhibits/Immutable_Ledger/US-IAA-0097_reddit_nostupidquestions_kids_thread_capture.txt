@@ -1,0 +1,20 @@
+SOURCE: https://www.reddit.com/r/NoStupidQuestions/comments/1ykrfz9/lead_azide_kids/
+THREAD: "Lead azide + kids?" — r/NoStupidQuestions, u/Remarkable_Depth296, ~4d before capture (≈2026-12-14)
+CAPTURE METHOD: Browser-rendered text capture via OpenCode browse extension (user's Brave browser). Captured 2026-12-18 ~12:07 UTC.
+VERIFICATION: PUBLIC_CAPTURE_UNAUTHENTICATED / PENDING_LEGAL_REVIEW. Community trust/health-anxiety material — directly relevant to independent-verification demand (GRA mission space).
+
+--- OP (verbatim) ---
+"Howdy all. Throw away because I have family in here. We're looking forward to the holidays but have family who live within the 100 mile radius of the lead azide detonation site in Iowa. Of course, we've chosen to prioritize the safety of our children until further information is available regarding dispersal in the soil, waterways, and so forth. We are aware there's preliminary reports available by the EPA and the University of Iowa. Unfortunately, we're also heavily aware of the government's history of keeping its people safe (agent orange, asbestos, post 9/11, veterans affairs, etc). My question is this. Has anyone come across any independent information regarding the matter, specifically from those who do not receive government funding? If that cannot be answered, that's okay. My follow up question is would you, in good conscience, risk taking your kids to see family on a visit so soon within this radius to see family? (Edit to add: any additional information referenced please provide citation, thank you!)"
+
+--- Selected comments (verbatim as rendered) ---
+DismalAd6639: "University of Iowa students did an independent study, so did a few news organizations. It's safe"
+Remarkable_Depth296 (OP): "The only information I've found from news organizations has been just regurgitations of the same things released by the EPA and the University of Iowa. If you could send some my way I'd love to check it out! We're just trying to play it as safe as possible for our children"
+SakanaToDoubutsu (Top 1% Commenter): "The detonation contained about 7,000 pounds of pure lead, of which we'd expect about half of that to be ejected down & contained in the soil. For context, the US aviation industry still burns leaded aviation fuel, and the EAA airshow in Oshkosh Wisconsin sells about 300,000 gallons of leaded AvGas every year which puts out about 2,000 pounds of lead. Realistically your environmental lead exposure risk is orders of magnitude less than going to a regional airshow..."
+KronusIV (Top 1% Commenter): "I'm sure if you looked you could find people that say almost anything on the topic. But if you don't trust the EPA and the U of I do give you accurate info, then who would you trust? Those institutions are best equipped to do the job right, anyone else is just going to be giving you guesses and rumors."
+Sad-Corner-9972: "The mapping distributed prior were absolute worst case scenarios. The detonation went as well as possible, there is no additional risk away from the plant site."
+Eric848448 (Top 1% Commenter): "You're fine."
+
+ANALYTICAL NOTES:
+- OP's demand for "independent information... from those who do not receive government funding" = community trust gap; the HYSPLIT third-party model (US-IAA-0058) + UI IIHR independent monitoring (US-IAA-0013/0049) are exactly the class of independent sources this thread seeks — both now in the evidence file.
+- Commenter mass figure ("about 7,000 pounds of pure lead") is UNVERIFIED folk arithmetic — do not use; captured permit mass is redacted (US-IAA-0008); secondary sources say 9,500-10,000 lb of lead AZIDE (not pure lead).
+- "mapping distributed prior were absolute worst case" — lay perception aligns with the EF 1.0 (100% release) conservative assumption narrative (F-13).

@@ -127,3 +127,25 @@
 - All raw-data analysis above was computed from the **hashed captures in this repo** (US-IAA-0050..0054), not from live services — re-running queries against EPA services later may return different values (they are live layers); the captures are the fixed reference.
 - Station coordinates for AS01–AS04 are not published in any captured layer; distance-to-IAAAP analysis for AS04 (highest non-zero) is **not possible** from captures alone — registry layer (US-IAA-0054) lacks geometry.
 - The identical duplicate (agricultural_impact == soybean capture) was deduped with a note in US-IAA-0061's excerpt.
+
+## F-15. Congressional & official social-media record (pre-detonation oversight) (V-13/V-22/V-25)
+
+**Sources:** US-IAA-0092 (Schakowsky thread, 11-24), US-IAA-0093 (Kelly thread, 11-24), US-IAA-0091 (IDPH thread, 11-23), US-IAA-0084/0085 (Bell/Sorensen letter, 11-30), US-IAA-0089/0090 (Illinois EPA/DPH pages), US-IAA-0086 (aeromechinsider, 12-04), US-IAA-0087 (wire).
+
+- **Nov 23 (IDPH, official state account):** detonation "on hold following a federal appeals court ruling"; "The president says the Army will wait for the court's approval and agreement from Iowa's governor-elect before proceeding. There is currently no confirmed detonation date." — official state-health corroboration of the V-13 chain (still secondary; Truth Social primary capture blocked).
+- **Nov 24 (Rep. Schakowsky):** "The Trump Administration must be transparent about the risks. Families deserve clear answers…" + resource links (IL EPA updates page, AirNow, Army ASC).
+- **Nov 24 6:30 PM (Rep. Kelly):** "…aware of the Army's planned detonation… tomorrow. I am deeply concerned about the risks to our communities & **oppose moving forward with this detonation**." + USDA farmers/ranchers resources + IL DPH release links.
+- **Nov 30 (Bell/Sorensen letter, 9 signers — 5 members incl. 2 Republicans + 4 Members-Elect):** tri-state (IA/IL/MO) health framing; EJ history citation ("long history of toxic and radioactive exposure and the federal government's repeated failure to take responsibility"); **"Despite identifying this threat more than eight months ago"** (March inspection → Nov 25 detonation); "repeated postponements… changing projections of the affected areas" (congressional notice of the plume-map/EF changes — ties to F-13); "adequacy of communication with local communities and Congress"; demands: personal briefing, accountability plan, regular updates.
+- **Dec 4 (aeromechinsider):** Army investigation confirmed; **scope/completion/disclosure plan not public**.
+- Illinois side built a cross-border response apparatus pre-detonation: IL EPA updates page (0089), IL DPH Nov-18 release (0090) + 7-post Bluesky thread (0091), Illinois Dept of Agriculture livestock guidance referenced by IDPH/USDA.
+
+## F-16. Community response & the independent-verification trust gap (V-28 context; GRA mission relevance)
+
+**Sources:** US-IAA-0095 (r/Damnthatsinteresting, 14K votes/2.4K comments), US-IAA-0096 (r/Rabbits hay thread), US-IAA-0097 (r/NoStupidQuestions kids thread), US-IAA-0094 (witness post), US-IAA-0098 (C&EN), US-IAA-0099 (USDA page).
+
+- **Mega-thread sentiment (0095):** fear, anger, "People need to be investigated and criminal charges needed handed out"; agricultural questions (Iowan commenter: most Iowa crops ethanol-bound; corn doesn't absorb lead); water-saturation technique question (answered by captured permit conditions: water suppression + mod-1 additions); timing criticism.
+- **Livestock/hay concern (0096):** surface deposition on stored hay (remove-top-layer guidance); lead poorly accumulates in above-ground plant parts; Oxbow hay out-of-range note. Concrete ag-impact texture for V-28.
+- **Trust gap (0097):** family within 100 miles explicitly seeks "independent information… from those who do not receive government funding," citing historical betrayals (Agent Orange, asbestos, post-9/11, VA). **The evidence file now contains exactly that class of material**: third-party HYSPLIT model (0058), UI IIHR independent monitoring (0013/0049/0088), mlhunt_ncc GIS (0059-0061), third-party StoryMaps (0062/0063). One commenter's folk figure ("about 7,000 pounds of pure lead") is UNVERIFIED — do not use; permit mass is redacted (0008).
+- **Witness observation (0094):** same-day lay post: plume "doesn't seem to be too large… Just because no large plum does not mean issues will be limited." Photos referenced but NOT captured (lazy-loaded; permissioned capture would be needed).
+- **Science media (0098):** C&EN: aftermath "better than anticipated."
+- **USDA posture (0099):** food supply safe (USDA/FDA protocols + renewed USDA-FDA-EPA contaminant-testing MOU); livestock/feed/water guidance coordinated with IDALS — IDALS guidance page is a further capture lead.

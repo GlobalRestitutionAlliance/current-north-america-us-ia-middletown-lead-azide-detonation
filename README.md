@@ -12,7 +12,7 @@ Full sourced detail: `00_Master_Knowledge_Base/executive_summary_dossier.md` and
 
 ## Status
 
-**PENDING_LEGAL_REVIEW.** 78 artifacts captured, SHA-256 hashed, and indexed (`03_Evidentiary_Exhibits/CITATION_INDEX.csv`, US-IAA-0001..0078): full court record, agency permits/releases, **raw monitoring datasets** (epa.gov/IowaData via ArcGIS REST), **independent third-party data** (NOAA HYSPLIT plume model; community GIS ag/waterway-impact analysis; StoryMaps), and **press/oversight captures (leads only)**. Forensic analysis: `00_Master_Knowledge_Base/data_analysis_findings.md`. **Nothing here is `VERIFIED`** — that requires human/legal sign-off per project guardrails. User-reported items remain labeled *user-reported/unverified* in `pipeline/`.
+**PENDING_LEGAL_REVIEW.** 99 artifacts captured, SHA-256 hashed, and indexed (`03_Evidentiary_Exhibits/CITATION_INDEX.csv`, US-IAA-0001..0099): full court record, agency permits/releases, **raw monitoring datasets** (epa.gov/IowaData via ArcGIS REST), **independent third-party data** (NOAA HYSPLIT plume model; community GIS ag/waterway-impact analysis; StoryMaps), **congressional records** (Bell/Sorensen 9-signer letter + oversight press), **official social threads** (IDPH/Schakowsky/Kelly via browser capture), **cross-border state pages** (IL EPA/DPH, USDA, Iowa/Missouri), **community testimony** (Reddit threads), and press captures (leads only). Forensic analysis: `00_Master_Knowledge_Base/data_analysis_findings.md` (F-1..F-16). **Nothing here is `VERIFIED`** — that requires human/legal sign-off per project guardrails. User-reported items remain labeled *user-reported/unverified* in `pipeline/`.
 
 ## Structure (Cuba-parallel, adapted for current events)
 

@@ -1,0 +1,11 @@
+SOURCE: https://bsky.app/profile/marcusd.bsky.social/post/3n35hfkxamk2l
+ACCOUNT: ✶ MarcusD ✶ (@marcusd.bsky.social) — private individual (witness posting)
+CAPTURE METHOD: Browser-rendered text capture via OpenCode browse extension (user's Brave browser, CDP relay). Captured 2026-12-18 ~12:02 UTC.
+VERIFICATION: PUBLIC_CAPTURE_UNAUTHENTICATED / PENDING_LEGAL_REVIEW. Post states "Two different views" (photos attached to post); image files NOT captured (lazy-loaded; would require additional fetch with permission/attribution considerations).
+
+--- POST (10:18 AM · Nov 25, 2026 — post-detonation, same day) ---
+Two different views of the detonation of lead azide in Middletown Iowa. Glad to see from at least these views the plume doesn't seem to be too large. Still not a good situation. Just because no large plum does not mean issues will be limited.
+
+Engagement: 12 reposts, 3 quotes, 48 likes, 3 saves.
+
+EVIDENTIARY NOTE: Lay witness observation of plume appearance same-day; relevant to V-29/data-integrity context and public-notification realism; NOT a measurement; photos not captured.

@@ -1,0 +1,24 @@
+SOURCE: https://bsky.app/profile/robinkelly.house.gov/post/3n33sfwk2j222
+ACCOUNT: Congresswoman Robin Kelly (@robinkelly.house.gov) — official congressional account (D-IL-02)
+CAPTURE METHOD: Browser-rendered text capture via OpenCode browse extension (user's Brave browser, CDP relay). Captured 2026-12-18 ~12:02 UTC.
+VERIFICATION: PUBLIC_CAPTURE_UNAUTHENTICATED / PENDING_LEGAL_REVIEW.
+
+--- POST 1/3 (6:30 PM · Nov 24, 2026) --- [KEY: pre-detonation congressional opposition statement]
+My team & I are aware of the Army's planned detonation of a toxic lead azide compound near the Illinois-Iowa border, tomorrow.
+
+I am deeply concerned about the risks to our communities & oppose moving forward with this detonation.
+
+--- POST 2/3 (Nov 24-25, 2026) ---
+The USDA has put this guide together for farmers and ranchers: www.usda.gov/about-usda/d...
+[full link: https://www.usda.gov/about-usda/disaster-resource-center/iowa-resources]
+"Resources for Farmers and Ranchers In Iowa — USDA resources for livestock producers near Middletown, Iowa, on the lead azide detonation at the Iowa Army Ammunition Plant."
+NOTE: USDA page capture BLOCKED (HTTP 403 via urllib) — linked as lead; retry via browser session if needed.
+
+--- POST 3/3 (Nov 24-25, 2026) ---
+Here are some health guidance and resources for Illinois families: dph.illinois.gov/resource-cen...
+[full link: https://dph.illinois.gov/resource-center/news/2026/november/18-release-2.html]
+"Illinois Officials Monitoring Planned Detonation at Middletown, Iowa Army Ammunition Plant — Illinois Launches Webpage to Share Latest Information Regarding the Planned Iowa Ammunition Plant Detonation" (dph.illinois.gov; captured separately)
+
+--- Visible replies (context) ---
+Marsha Ahrenkiel (@phantomwords.bsky.social): "Deeply concerned?"
+Eggsy McGee (@eggsymcgee.bsky.social): "When cleaning up the lead dust, it is essential that you wear PPE to avoid exposure. OSHA requires: 1. A tight-fitt..." [truncated]

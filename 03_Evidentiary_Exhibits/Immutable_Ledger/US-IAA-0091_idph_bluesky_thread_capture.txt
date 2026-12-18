@@ -1,0 +1,36 @@
+SOURCE: https://bsky.app/profile/did:plc:r36xfobaxrpbzeq6p34ohjuw/post/3n2yunyg5ec2y
+ACCOUNT: IDPH | Illinois Department of Public Health (@idph.bsky.social) — official state health agency account
+CAPTURE METHOD: Browser-rendered text capture via OpenCode browse extension (user's Brave browser, CDP relay). Captured 2026-12-18 ~12:05 UTC.
+VERIFICATION: PUBLIC_CAPTURE_UNAUTHENTICATED / PENDING_LEGAL_REVIEW. Social-media capture; thread continues beyond captured slice; images/links not captured.
+THREAD TITLE (post 1/7): "You deserve clear information about potential lead exposure in your community."
+
+--- POST 1/7 (2:32 PM · Nov 23, 2026) ---
+You deserve clear information about potential lead exposure in your community.
+
+If you live in the western part of Illinois, here's what you need to know right now to prepare to protect yourself, your children, and your animals. 🧵
+
+--- POST 2/7 (Nov 23, 2026) ---
+The planned detonation of degraded lead azide at the Iowa Army Ammunition Plant is on hold following a federal appeals court ruling. Officials still warn that it could detonate unintentionally as the material continues to degrade.
+
+--- POST 3/7 (Nov 23, 2026) --- [KEY: V-13 corroboration by official state account]
+The president says the Army will wait for the court's approval and agreement from Iowa's governor-elect before proceeding.
+
+There is currently no confirmed detonation date.
+
+We'll continue sharing updates as the situation develops.
+
+--- POST 4/7 ---
+If you live in the area, follow these safety precautions to limit your exposure:
+➡️ Stay indoors and keep windows closed for 24 to 48 hours after detonation.
+➡️ Use a portable air cleaner to help your furnace filter.
+
+--- POST 5/7 ---
+➡️ Wash your hands with soap and water before eating and drinking.
+➡️ Wash outdoor surfaces with visible dust with soap and water.
+➡️ If you need to drive through an area impacted by the dust, set your car's AC/heater to recirculate.
+
+--- POST 6/7 ---
+If you have pets, livestock, or animals outdoors, follow all guidance from the Illinois Department of Agriculture.
+
+--- POST 7/7 ---
+Lead is a toxic metal that can cause serious health risks when inhaled or swallowed. There's no safe amount of lead in the body — especially for young children and pregnant people.

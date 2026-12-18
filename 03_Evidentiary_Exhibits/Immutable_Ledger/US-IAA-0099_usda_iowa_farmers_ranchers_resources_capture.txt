@@ -1,0 +1,27 @@
+SOURCE: https://www.usda.gov/about-usda/disaster-resource-center/iowa-resources
+PAGE: "Resources for Farmers and Ranchers In Iowa" — USDA Disaster Resource Center (official U.S. government page)
+CAPTURE METHOD: Browser-rendered text capture via OpenCode browse extension (user's Brave browser, CDP relay). Direct urllib was 403-blocked; browser session succeeded. Captured 2026-12-18 ~12:12 UTC. EXCERPT of visible page text (first ~2000 chars); remainder of page not captured.
+VERIFICATION: PUBLIC_CAPTURE_UNAUTHENTICATED / PENDING_LEGAL_REVIEW. Linked from Rep. Kelly's Bluesky thread (see bsky_robinkelly capture).
+
+--- Page text (verbatim as rendered, excerpt) ---
+Resources for Farmers and Ranchers In Iowa
+
+The U.S. Department of Agriculture (USDA) is coordinating closely with the Iowa Department of Agriculture and Land Stewardship (IDALS) regarding the controlled detonation of lead azide at the Iowa Army Ammunition Plant. For impacted livestock producers located near Middletown, Iowa, IDALS has published guidance with suggested actions before, during, and after the planned detonation.
+
+Is the food supply safe?
+
+Yes, the food supply remains safe. Both USDA and FDA have proper protocols in place to ensure there are no heavy metals, including lead, in the food that enters the supply chain. Additionally, USDA, FDA, and EPA signed a renewed Memorandum of Understanding to test meat, poultry, and egg products for contaminants earlier this year.
+
+What do I do with my livestock?
+
+Consistent with IDALS guidance, consider moving livestock to an alternate location or inside a barn, machine shed, or shelter, if possible. Keep livestock at an alternate location or indoors until the Army gives an "all clear" and the air plume has passed by your area. Following the detonation, work with your veterinarian to monitor your livestock for signs of acute or chronic lead poisoning and to determine if you should test livestock for potential lead exposure.
+
+What do I do with livestock feed and water?
+
+Consistent with IDALS guidance, move livestock feed, hay bales, and portable water tanks indoors to prevent possible contamination. If these livestock supplies cannot be moved, cover them with a tarp.
+
+How will I know if my livestock is safe to slaughter [text truncated at capture slice]
+
+--- Notes ---
+- IDALS (Iowa Dept of Agriculture and Land Stewardship) guidance is referenced — a further lead to capture (IDALS site).
+- USDA/FDA/EPA renewed MOU on testing meat/poultry/egg for contaminants "earlier this year" (2026) — referenced fact, not independently captured.

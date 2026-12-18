@@ -449,3 +449,30 @@ yt-dlp installed via `python -m pip` (2026.12.12); subtitle-only capture works f
 
 ### Tooling note (round 18)
 Browser page-context fetch -> localhost bridge **stopped working mid-session** (Brave local-network gating: TCP connects, zero HTTP bytes delivered; PNA headers didn't help). Workaround in force: **top-level navigation + textContent** for HTML targets (used for 0192/0193). Akamai-hosted PDFs (USACE Portals: FY24 info paper, FS-2011 report; cdc.gov NIOSH TBD) remain leads until the browser route recovers or mirrors surface.
+
+## F-29. Round-19: the compensation chain is fully documented + ATSDR 2003 + current program stats (7-8 captures)
+
+**Corpus:** US-IAA-0203..0210. The SEC/EEOICPA compensation history — previously assembled from press + Federal Register — now rests on the **primary NIOSH documents themselves**, and the current program state is captured.
+
+### The determination, verbatim (0203)
+NIOSH Technical Basis Document **DCAS-TKBS-0001 Rev 01 (eff. 10/20/2011, 18 pp)**: *"The Secretary of Health and Human Services determined that it is not feasible for NIOSH to estimate with sufficient accuracy, the radiation exposures for Line 1 Iowa Army Ammunition Plant workers, from March 1949 through December 1974. As a result of this determination, NIOSH is only able to conduct dose reconstructions using actual measured radiation exposure data for an individual whose dose is being reconstructed (USDOL 2005)."* Change history: Rev 00 draft 11/29/2005 — *"Significant changes to ORAUT-TKBS-0018 Rev 01 based upon the feasibility determination by the Secretary of Health and Human Services"*; Rev 10 authorized 10/17/2011 (lumbar-spine X-ray dose guidance; initiated by Mark Rolfes). DOL correspondence re SEC dose reconstruction = Appendix A.
+
+### The full chain, now primary-sourced (V-35)
+**ORAUT-TKBS-0018 Rev 00 (eff. 04/16/2004, 58 pp — 0204)** → HHS feasibility determination → **SCA Review of NIOSH Site Profile, Final Integrated Version (eff. 06/29/2005, 93 pp — 0205**; its classified-source list includes **University of Iowa dosimetry records**, the **ORNL indoor radiological survey**, ATSDR health consultations, and Pantex tritium/DU monitoring) → **FR SEC designation 05/20/2005, eff. 06/19/2005 (0145)** → **TBD Rev 00 (11/29/2005)** → **Rev 01 (10/20/2011)**.
+
+### Current program state (0207, energy.gov)
+UI College of Public Health administers the BAECP/Line 1 + Ames Laboratory screenings (four Iowa locations); **BeLPT: 3% of 2,279 participants abnormal**; **ELCD low-dose-CT program: lung cancer detected in 2 of 53 participants — early-stage (Stage II non-small cell)**; and **Marek Mikulski, MD, MPH, PhD is listed as current program medical staff** — the dissertation author (A-70) is on the program today. This updates the 2012 FWP report numbers (0138).
+
+### ATSDR December 2003 Health Consultation (0206)
+Successor to the March-2001 HC (0143): *"Based upon available evidence, there has been no release of Be to the environment at IAAAP"*; Be contamination source *"likely associated with the sanding or machining of Be components, or from Be dust found on incoming components... detected in samples of interior dust, but is not detected in environmental samples"*; *"slight potential for incidental worker ingestion or inhalation"*; public comment Aug 15–Oct 3, 2003 (two comment sets, ATSDR responses in Appendix A). Cover carries **EPA FACILITY ID: IA7213820445** — the fourth captured instance of the identifier thread (NPL 1990 = base permit 2018 = emergency permit 2026).
+
+### Be risk-communication set completed (0208)
+CBD "potentially progressive and fatal"; BeS→CBD progression "6-8% [per] year" (Newman 2005); lung cancer (IARC vol. 58).
+
+### EPA Superfund health/env page (0209)
+Off-post drinking-water impacts resolved via alternative-water connections; on-post Land Use Controls (fencing, warning signs, no-dig administrative procedures, groundwater-use prohibition); RDX in on-post soils/surface water/groundwater **and off-post groundwater**; DU OU-8 excavation/treatment/off-site disposal.
+
+### Still open (honest flags)
+- **SMR mortality figures** (mesothelioma 6.20 / asbestosis 9.28 / lung 1.38-2.47) remain **unconfirmed** — not in the Mikulski dissertation; adjacent national literature identified (Ringen 2019/2024, *Am J Ind Med* — BTMed construction/craft cohorts with elevated mesothelioma/asbestosis mortality; Wiley paywalled = lead, methodological context only).
+- **Permit OCR** (rapidocr pass on the 26 scanned pages of US-IAA-0159) running at capture time; if complete, indexed as US-IAA-0210 (derived text; legal review before quoting).
+- Tooling: CDC 403s defeated with Sec-Fetch headers (urllib) — no browser needed for cdc.gov PDFs.

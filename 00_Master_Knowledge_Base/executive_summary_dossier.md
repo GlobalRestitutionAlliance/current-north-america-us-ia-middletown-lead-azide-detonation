@@ -28,7 +28,7 @@ The lead azide (reactive D003 / toxic-for-lead D008; CAS 13424-46-9; DOT Hazard 
 4. **Agency scientific conclusions (non-detect)** are contested terrain: EPA releases [US-IAA-0003, 0011, 0012, 0038..0042] and independent UI results [US-IAA-0013, 0049] support "no deposition event"; petitioners' expert declarations (Thomas, Sahu, Fruin) [US-IAA-0025] and contemporaneous testing requests (hydrazoic acid, hydrogen cyanide, dinitrotoluenes, phthalates, diphenylamine — per secondary reporting, not captured) frame the evidentiary fight. **Raw datasets captured 2026-12-18** via the ArcGIS FeatureServer behind epa.gov/IowaData [US-IAA-0050..0055: Xact air monitoring 415 records; air cassette results 39 locations; non-structure soil 61 locations with Below_Background flags; water sampling 77 locations ("remaining data pending" per layer); station registry 43]. Water per-location results and remaining pending data are an open re-query action.
 5. **Redactions:** permit materials contain redacted elements for critical-infrastructure security at Army request [US-IAA-0008; US-IAA-0009 site profile] — FOIA/exemption analysis will matter for the AR.
 
-## 3. Evidence inventory (99 captures)
+## 3. Evidence inventory (114 captures)
 
 - **Court record (RECAP, docket 75150222 / PACER 116088):** US-IAA-0010, 0015..0037 (petition; emergency motion; stay orders; briefing schedule; exclusion notice; Teller/Macy/Shirley declarations; opposition; Exs. 1-4 incl. permit + EPA approval memo; supplement motion + expert declarations; date-change notice; opinion; clerk letter; modification notice + Dec 4 approval memo).
 - **Agency permits/notice:** US-IAA-0002 (public notice), 0008 (redacted permit PDF), 0028 (permit as filed).

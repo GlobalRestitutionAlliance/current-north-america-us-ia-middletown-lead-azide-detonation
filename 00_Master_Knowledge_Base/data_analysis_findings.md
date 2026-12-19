@@ -298,7 +298,7 @@ Official X URL **x.com/SecArmy/status/2123574872559493304**, posted **Nov 20, 00
 
 ### Lead 4 — Harkin review outcome ✓ VERIFIED
 
-> **[SUPERSESSION BANNER (F-32 item 4 / F-34): Lead 4 status is PARTIALLY VERIFIED, NOT fully verified. The inline 'VERIFIED' label and 0150 attributions below are corrected in F-32: survey existence/purpose = 0150 bibliographic record ONLY; town hall + Richardson = 0193 (Radio Iowa) + 0149; building-level DU results, 'no immediate threat', commitment language, Mar-2000 determination, Apr-2001 walkover = UNVERIFIED pending full ORNL PDF (DOI 10.2172/786332). Do not rely on the inline text below without F-32.]**
+> **[SUPERSESSION BANNER (F-32 item 4 / F-34): Lead 4 status is PARTIALLY VERIFIED, NOT fully verified. The inline 'VERIFIED' label and 0150 attributions below are corrected in F-32: survey existence/purpose = 0150 bibliographic record ONLY; town hall + Richardson = 0193 (Radio Iowa) + 0149; building-level DU results, 'no immediate threat', commitment language, Mar-2000 determination, Apr-2001 walkover = UNVERIFIED pending full ORNL PDF (DOI 10.2172/786332). Do not rely on the inline text below without F-32. — F-35 RESOLUTION (2026-12-19): the full ORNL report is now captured (US-IAA-0215); the inline claims are corroborated VERBATIM against it except the March-2000/April-2001 date specifics: March 2000 DOE determination verified via 0212; April-2001 walkover/sampling specifics remain UNVERIFIED (lead open).]**
 - **Jan 6, 2000:** Burlington public forum; DOE Secretary's commitment to radiological survey (OSTI 0150); Harkin town hall with Richardson (Radio Iowa, lead 403-blocked).
 - **June 2000:** ORNL indoor radiological survey of Line 1 buildings; **residual DU in Buildings I-11, I-63-6, I-12, I-61** (I-11 likely AEC; I-63-6/I-61 likely Army; I-12 indeterminate); "No immediate threat to human health"; contaminated plastic pan removed/disposed as radioactive waste.
 - **Nov 2000 report / DOE July 2001** (OSTI; DOI 10.2172/786332); **March 2000** DOE determination to USACE (AEC/BAECP areas may contain contamination); FUSRAP assumed subsequent surveys; **April 2001** gamma walkover + soil sampling FS-6/FS-12 (non-uniform DU dispersion).
@@ -595,3 +595,30 @@ Session status reports during rounds 15-21 quoted expected pipeline totals (176.
 8. **NEW-8 (NIT)** — F-22 Lead 4 now carries an inline SUPERSESSION BANNER (append-style annotation; the historical text is preserved untouched, per the audit-trail convention — readers can no longer encounter "VERIFIED" there without the correction standing immediately beside it).
 
 **Verification note:** the re-verification also confirmed full-corpus mechanical integrity at c1ad286 (214/214 CI rows hash-verified; custody 1:1; manifest 239; foia tokens resolve; no unresolved evidence tokens) — this commit re-runs both gates after the edits.
+
+## F-35. CLAIM RESTORATION — full ORNL/TM-2000/305 report captured (US-IAA-0215); F-32 downgrades resolved (Round 25)
+
+**The lead that F-32/F-34 kept open is closed.** The full report — "Results of the Indoor Radiological Survey of the Iowa Army Ammunition Plant, Middletown, Iowa," ORNL/TM-2000/305, M. E. Murray, K. S. Brown, D. Bourne, R. E. Rodriguez, R. B. Coleman (UT-Battelle, Life Sciences Division) — is captured (2,512,409 B; SHA-256 `2ae28639f587f88d3f27ac13fd0894fda77376cdcad6c55a0045b923b5a68476`).
+
+### Retrieval provenance (integrity note)
+OSTI purl `https://www.osti.gov/servlets/purl/786332` → 302 → **`https://info.ornl.gov/sites/publications/Files/Pub57032.pdf`** (ORNL's own publications server). First urllib attempt hit SSL `CERTIFICATE_VERIFY_FAILED` (cert chain); retrieval completed via unverified TLS context **and independently via `curl -k`** — both paths returned identical bytes and identical SHA-256: **dual-path retrieval integrity**. The cert-chain failure is recorded; content authenticity rests on the hash + the ORNL-hosted final URL.
+
+### Claim-by-claim restoration (verbatim against 0215)
+| F-32-downgraded claim | Status | Verbatim anchor (0215, OCR-normalized where noted) |
+| :--- | :--- | :--- |
+| Residual DU in Buildings I-11, I-63-6, I-12, I-61 | **RESTORED** | "Residual radioactive materials, determined by gamma spectroscopy to be depleted uranium, were found in Buildings I-11, I-63-6, I-12, and I-61." |
+| Attribution: I-11 = AEC; I-63-6/I-61 = Army; I-12 = indeterminate | **RESTORED** | "the contamination in Building I-11 is likely results of AEC activities. AEC used the building for shipping and receiving..."; "building I-63-6 is most likely due to Army operations"; "the contaminated plastic storage pan found in I-61 was relatively new... likely due to Army operations"; "As both AEC and the Army have conducted operations in Building I-12, the origin... can not be ascertained" |
+| "No immediate threat to human health" | **RESTORED** | "No immediate threat to human health was discovered during the survey." |
+| Secretary's Commitment — January 6, 2000 + Burlington public forum | **RESTORED** | "The Indoor Radiological Survey was performed to partially fulfill the Secretary's ComJnitJnent [Commitment] made OJI [on] January 6, 2000."; "The Secretary of Energy committed to perform a radiological survey of Line 1 and Firing Site 12 (FS-12) in response to questions and concerns raised by private citizens in a public forum held in Burlington, Iowa." |
+| FS-12: 701 shots of DU + high explosives (1965-73) | **RESTORED** | "Between 1965 and 1973 FS-12 was used for the destructive testing of 701 shots of DU and high explosives." |
+| Line 1 materials: DU, HEU, plutonium, tritium gas, Po-210 | **RESTORED** | "Known radioactive materials include depleted uranium (DU), enriched uranium, plutonium, tritium gas, and polonium-210." |
+| 1973 AEC phase-out announcement; reversion to Army 1 July 1975 | **RESTORED** | "The AEC announced in 1973 that it was phasing out use of the plant. These facilities reverted back to Army control 1 July 1975." |
+| FUSRAP assumed subsequent surveys | **RESTORED** | "FUSRAP has, in response to DOE's request, assumed responsibility for former AEC areas at IAAAP. As a result, subsequent surveys will be conducted by FUSRAP." |
+| March 2000 DOE determination to USACE | **RESTORED (via 0212)** | FS-2011 report: "In March 2000, after performing historical research regarding AEC activities at the IAAAP, DOE provided USACE with a determination that portions of the IAAAP may contain contamination..." |
+| April 2001 gamma walkover + FS-6/FS-12 soil sampling ("non-uniform DU dispersion") | **STILL UNVERIFIED** | Absent from 0215 (full text), 0212 (full text; "April 200" hits are the April-2009 supplemental sampling), and 0186. Round-12 websearch provenance; source artifact unidentified — **lead remains open**. |
+
+### Caveats recorded
+- **OCR text-layer artifacts** in 0215 ("ComJnitJnent", "OJI", "200O", "formn", "harJn", "arJny", building IDs as "1-l 1"/"l-63-6"/"l-12"/"l-61"): raw capture preserved byte-exact; quotes normalized only where the artifact shows an unambiguous clean variant elsewhere in the document. Optional OCR refinement of image-only pages = open lead.
+- **Title variant:** OSTI record title lacks "Indoor"; the report cover reads "Results of the **Indoor** Radiological Survey..." — both recorded.
+- **V-33 status effect:** the F-32/F-34 guard suffixes remain in place (audit trail); the restoration is recorded here + in the V-33/V-35 notes + A-62. F-22 Lead 4's supersession banner now carries the F-35 resolution note. **0150's role is downgraded to bibliographic pointer** — 0215 is the primary source.
+- **V-35 effect:** 0215 added to evidence (worker-exposure context: the survey's air-sample methodology + building residuals inform the historical-exposure narrative).

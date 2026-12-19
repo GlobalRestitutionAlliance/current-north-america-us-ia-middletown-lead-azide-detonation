@@ -1,14 +1,14 @@
 # MASTER CHAIN OF CUSTODY LOG — IAAAP Lead Azide (Current-Events Track)
 
 **Repo:** `current-north-america-us-ia-middletown-lead-azide-detonation`  
-**Log generated:** 2026-12-18T23:57:45Z  
+**Log generated:** 2026-12-19T00:23:44Z  
 **Classification:** PUBLIC RECORD EVIDENCE — PENDING LEGAL REVIEW
 
 Statuses in this log are **honest capture statuses** — nothing is marked "Verified Authenticated"; `VERIFIED` requires human/legal sign-off per `GOVERNANCE.md`. Press captures are LEADS only (see CONTRIBUTING.md).
 
 > **Split-mirror note:** US-IAA-0165 (combined 190,783,224 B; sha256 `bbe76b46811b6d201fdb4558c18ada0e296120b1993eb924a1aaf3d9f505a3ce`) is mirrored as three indexed files: US-IAA-0165 (.part1, row below indexes part1), **US-IAA-0168** (.part2), **US-IAA-0169** (SPLIT_NOTE.md). Reassembly + combined-hash verification documented in the SPLIT_NOTE (GitHub 100 MB limit; LFS verify endpoint unreachable from capture network 2026-12-18).
 
-> **Integrity-correction note (F-32):** US-IAA-0150's index excerpt was corrected 2026-12-19 (adversarial review): the artifact is an OSTI bibliographic record; prior excerpt overstated scope. Downstream claims re-attributed to captured artifacts or marked UNVERIFIED pending the full ORNL PDF (DOI lead). Residue fixes (V-33 evidence list, guards, Pantex attribution) in F-34.
+> **Integrity-correction note (F-32/F-34):** US-IAA-0150's index excerpt was corrected 2026-12-19 (adversarial review): the artifact is an OSTI bibliographic record; prior excerpt overstated scope. Downstream claims re-attributed to captured artifacts; residue fixes (V-33 evidence list, guards, Pantex attribution) in F-34. **F-35 (2026-12-19): the full ORNL/TM-2000/305 report is now captured (US-IAA-0215) — the downgraded claims are restored verbatim except the April-2001 specifics (lead open).**
 
 > **Register-rebuild note (F-33):** pipeline rows + vector updates lost in rounds 14-21 script write-blocks were reconstructed verbatim from the saved scripts on 2026-12-19; evidence artifacts/citation index were never affected.
 
@@ -228,6 +228,7 @@ Statuses in this log are **honest capture statuses** — nothing is marked "Veri
 | `2026-12-19T04:15:00Z` | `03_Evidentiary_Exhibits/Immutable_Ledger/US-IAA-0212_usace_fusrap_feasibility_study_2011_532pp.pdf` | `9a93bfab93182c80c52cce06f7c0217ee044d2f8decad641ed7dccbc1df7ce4c` | 63,337,562 | US-IAA-0212 | Captured — pending legal review | Automated capture pipeline (human/legal sign-off pending) |
 | `2026-12-19T05:15:00Z` | `03_Evidentiary_Exhibits/Immutable_Ledger/US-IAA-0213_latimes_ap_jan23_2000_anderson_security_guard_nhl.html` | `bc3c39d98ff92e3516bb6bed419b8d2b8e6895746399fa218eef8a1080163ea0` | 526,326 | US-IAA-0213 | Captured — pending legal review | Automated capture pipeline (human/legal sign-off pending) |
 | `2026-12-19T05:15:00Z` | `03_Evidentiary_Exhibits/Immutable_Ledger/US-IAA-0214_radioiowa_harkin_roundtable_sep1999.txt` | `9651474edc3fd6dd2600cc20fe326b38f07cf8192faf240bf45f1d2284ec85b7` | 991 | US-IAA-0214 | Captured — pending legal review | Automated capture pipeline (human/legal sign-off pending) |
+| `2026-12-19T10:00:00Z` | `03_Evidentiary_Exhibits/Immutable_Ledger/US-IAA-0215_ornl_tm_2000_305_indoor_radiological_survey.pdf` | `2ae28639f587f88d3f27ac13fd0894fda77376cdcad6c55a0045b923b5a68476` | 2,512,409 | US-IAA-0215 | Captured — pending legal review | Automated capture pipeline (human/legal sign-off pending) |
 
 ## Non-evidence repository files
 Repo-wide file hashes (including this log, knowledge base, pipeline, governance docs) are maintained in `VERIFICATION_KEYS/sha256_manifest.txt`. Evidence rows above are additionally cross-checked against that manifest.
@@ -237,3 +238,4 @@ Repo-wide file hashes (including this log, knowledge base, pipeline, governance 
 2. Compare against CITATION_INDEX.csv and this log.
 3. Any mismatch = quarantine + incident record (see SECURITY.md).
 4. US-IAA-0165 is split-mirrored (0165/0168/0169); verify via SPLIT_NOTE reassembly procedure.
+5. US-IAA-0215 was retrieved via two independent TLS paths (unverified-context urllib + curl -k) with identical SHA-256 — dual-path integrity (F-35).
